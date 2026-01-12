@@ -1,0 +1,115 @@
+.shippers-page {
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+/* MS Teams Shippers Grid */
+.shippers-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 16px;
+}
+
+.shipper-card {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.shipper-header {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.shipper-avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-color: var(--accent-primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--text-inverse);
+  flex-shrink: 0;
+}
+
+.shipper-avatar .material-icons {
+  font-size: 20px;
+}
+
+.shipper-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.shipper-info h3 {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: 2px;
+  line-height: 22px;
+}
+
+.shipper-info p {
+  font-size: 12px;
+  color: var(--text-secondary);
+  line-height: 16px;
+}
+
+.shipper-details {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.shipper-detail-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 12px;
+  background-color: var(--bg-secondary);
+  border-radius: var(--radius-medium);
+  border: 1px solid var(--border-color);
+}
+
+.shipper-detail-item .material-icons {
+  color: var(--text-tertiary);
+  font-size: 16px;
+  width: 16px;
+  height: 16px;
+}
+
+.shipper-detail-item > div {
+  flex: 1;
+  min-width: 0;
+}
+
+.detail-label {
+  font-size: 11px;
+  color: var(--text-tertiary);
+  margin-bottom: 2px;
+  line-height: 14px;
+  font-weight: 400;
+}
+
+.detail-value {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text-primary);
+  line-height: 20px;
+}
+
+.shipper-actions {
+  display: flex;
+  gap: 8px;
+  margin-top: 4px;
+}
+
+.shipper-actions .btn {
+  flex: 1;
+  justify-content: center;
+  min-height: 32px;
+  font-size: 13px;
+}
+

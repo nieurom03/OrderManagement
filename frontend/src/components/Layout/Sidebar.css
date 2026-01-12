@@ -1,0 +1,123 @@
+/* MS Teams Sidebar - Purple Background */
+.sidebar {
+  width: 240px;
+  background: linear-gradient(180deg, #6264a7 0%, #585a96 100%);
+  border-right: none;
+  display: flex;
+  flex-direction: column;
+  transition: width 0.2s cubic-bezier(0.1, 0.9, 0.2, 1);
+  box-shadow: 2px 0 8px rgba(0, 0, 0, 0.1);
+}
+
+.sidebar.collapsed {
+  width: 48px;
+}
+
+.sidebar-header {
+  height: 48px;
+  padding: 0 12px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+  min-height: 48px;
+  background: rgba(0, 0, 0, 0.1);
+}
+
+.sidebar-header .material-icons {
+  color: #ffffff;
+  font-size: 20px;
+  width: 20px;
+  height: 20px;
+}
+
+.sidebar-title {
+  font-size: 16px;
+  font-weight: 600;
+  color: #ffffff;
+  white-space: nowrap;
+  letter-spacing: -0.01em;
+}
+
+.sidebar-nav {
+  flex: 1;
+  padding: 4px 0;
+  overflow-y: auto;
+}
+
+/* MS Teams Navigation Items - Purple Theme with Shadow */
+.sidebar-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 0 12px;
+  height: 40px;
+  margin: 2px 8px;
+  color: rgba(255, 255, 255, 0.8);
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+  cursor: pointer;
+  border-radius: var(--radius-medium);
+  position: relative;
+}
+
+.sidebar.collapsed .sidebar-item {
+  justify-content: center;
+  padding: 0 8px;
+  margin: 2px 4px;
+}
+
+.sidebar-item:hover {
+  background-color: rgba(255, 255, 255, 0.15);
+  color: #ffffff;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+  transform: translateY(-1px);
+}
+
+.sidebar-item.active {
+  background-color: rgba(255, 255, 255, 0.25);
+  color: #ffffff;
+  font-weight: 600;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+.sidebar-item.active::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 8px;
+  bottom: 8px;
+  width: 3px;
+  background-color: #ffffff;
+  border-radius: 0 2px 2px 0;
+  box-shadow: 0 0 8px rgba(255, 255, 255, 0.5);
+}
+
+.sidebar.collapsed .sidebar-item.active::before {
+  display: none;
+}
+
+.sidebar-item .material-icons {
+  font-size: 20px;
+  width: 20px;
+  height: 20px;
+  filter: drop-shadow(0 1px 2px rgba(0, 0, 0, 0.2));
+}
+
+.sidebar-item span:not(.material-icons) {
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 20px;
+  white-space: nowrap;
+  flex: 1;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.1);
+}
+
+.sidebar-item.active span:not(.material-icons) {
+  font-weight: 600;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.2);
+}
+
+.sidebar.collapsed .sidebar-item span:not(.material-icons) {
+  display: none;
+}
+

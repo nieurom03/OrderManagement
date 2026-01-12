@@ -1,0 +1,67 @@
+[
+  {
+    "id": "menu-1",
+    "key": "dashboard",
+    "icon": "dashboard",
+    "path": "/dashboard",
+    "permissions": ["view_dashboard"],
+    "order": 1
+  },
+  {
+    "id": "menu-2",
+    "key": "orders",
+    "icon": "shopping_cart",
+    "path": "/orders",
+    "permissions": ["view_orders"],
+    "order": 2
+  },
+  {
+    "id": "menu-3",
+    "key": "shippers",
+    "icon": "local_shipping",
+    "path": "/shippers",
+    "permissions": ["view_shippers"],
+    "order": 3
+  },
+  {
+    "id": "menu-4",
+    "key": "routes",
+    "icon": "map",
+    "path": "/routes",
+    "permissions": ["view_routes"],
+    "order": 4
+  },
+  {
+    "id": "menu-5",
+    "key": "users",
+    "icon": "people",
+    "path": "/users",
+    "permissions": ["view_users"],
+    "order": 5
+  },
+  {
+    "id": "menu-6",
+    "key": "products",
+    "icon": "inventory_2",
+    "path": "/products",
+    "permissions": ["view_products"],
+    "order": 6
+  },
+  {
+    "id": "menu-7",
+    "key": "chat",
+    "icon": "chat",
+    "path": "/chat",
+    "permissions": [],
+    "order": 7
+  },
+  {
+    "id": "menu-8",
+    "key": "settings",
+    "icon": "settings",
+    "path": "/settings",
+    "permissions": [],
+    "order": 8
+  }
+]
+

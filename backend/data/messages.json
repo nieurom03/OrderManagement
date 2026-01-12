@@ -1,0 +1,142 @@
+[
+  {
+    "id": "msg-1",
+    "senderId": "user-1",
+    "senderName": "Admin User",
+    "receiverId": "user-2",
+    "receiverName": "Shipper One",
+    "message": "Chào bạn, đơn hàng ORD-2026-001 đã sẵn sàng để lấy hàng!",
+    "timestamp": "2026-01-12T08:00:00.000Z",
+    "read": true
+  },
+  {
+    "id": "msg-2",
+    "senderId": "user-2",
+    "senderName": "Shipper One",
+    "receiverId": "user-1",
+    "receiverName": "Admin User",
+    "message": "Cảm ơn admin! Tôi sẽ đến lấy hàng trong 15 phút.",
+    "timestamp": "2026-01-12T08:02:00.000Z",
+    "read": true
+  },
+  {
+    "id": "msg-3",
+    "senderId": "user-1",
+    "senderName": "Admin User",
+    "receiverId": "user-2",
+    "receiverName": "Shipper One",
+    "message": "Tuyệt vời! Khách hàng đang đợi ở địa chỉ giao hàng.",
+    "timestamp": "2026-01-12T08:05:00.000Z",
+    "read": true
+  },
+  {
+    "id": "msg-db973463-aa7d-4c72-aa1a-b6718947dec4",
+    "senderId": "user-1",
+    "senderName": "Admin User",
+    "receiverId": "user-2",
+    "receiverName": "Shipper One",
+    "message": "alo",
+    "timestamp": "2026-01-12T03:52:07.124Z",
+    "read": true
+  },
+  {
+    "id": "msg-04f7b177-bfaa-4d0b-86e7-71c836f669fb",
+    "senderId": "user-1",
+    "senderName": "Admin User",
+    "receiverId": "user-2",
+    "receiverName": "Shipper One",
+    "message": "lo",
+    "timestamp": "2026-01-12T04:02:45.213Z",
+    "read": true
+  },
+  {
+    "id": "msg-696e85fd-7450-42a2-af44-6c0585403c3a",
+    "senderId": "user-1",
+    "senderName": "Admin User",
+    "receiverId": "user-2",
+    "receiverName": "Shipper One",
+    "message": "alo",
+    "timestamp": "2026-01-12T04:06:58.786Z",
+    "read": true
+  },
+  {
+    "id": "msg-3d9c03f6-f739-432e-86eb-30c34f4de568",
+    "senderId": "user-1",
+    "senderName": "Admin User",
+    "receiverId": "user-3",
+    "receiverName": "Customer One",
+    "message": "alo",
+    "timestamp": "2026-01-12T04:13:30.436Z",
+    "read": true
+  },
+  {
+    "id": "msg-1f78b864-2131-449f-be16-9d25651a5143",
+    "senderId": "user-3",
+    "senderName": "Customer One",
+    "receiverId": "user-1",
+    "receiverName": "Admin User",
+    "message": "có",
+    "timestamp": "2026-01-12T04:14:10.997Z",
+    "read": true
+  },
+  {
+    "id": "msg-9010a2a5-dbc6-4219-a78f-f5a30eb830b6",
+    "senderId": "user-1",
+    "senderName": "Admin User",
+    "receiverId": "user-3",
+    "receiverName": "Customer One",
+    "message": "nhắn gì đó",
+    "timestamp": "2026-01-12T04:14:17.176Z",
+    "read": true
+  },
+  {
+    "id": "msg-b34c6545-60c0-4c94-8085-a09ad030e0d5",
+    "senderId": "user-3",
+    "senderName": "Customer One",
+    "receiverId": "user-1",
+    "receiverName": "Admin User",
+    "message": "ok",
+    "timestamp": "2026-01-12T04:14:58.708Z",
+    "read": true
+  },
+  {
+    "id": "msg-6c2c9f7f-cc79-4bc1-9532-1e63ce0495ec",
+    "senderId": "user-2",
+    "senderName": "Shipper One",
+    "receiverId": "user-1",
+    "receiverName": "Admin User",
+    "message": "ok cám on",
+    "timestamp": "2026-01-12T04:15:51.162Z",
+    "read": true
+  },
+  {
+    "id": "msg-0296a077-3845-46bd-b51c-44b0ff39229c",
+    "senderId": "user-2",
+    "senderName": "Shipper One",
+    "receiverId": "user-3",
+    "receiverName": "Customer One",
+    "message": "alo bạn",
+    "timestamp": "2026-01-12T04:17:25.520Z",
+    "read": true
+  },
+  {
+    "id": "msg-1b1ddea2-6c65-4f6e-b8be-b9887017ed8f",
+    "senderId": "user-3",
+    "senderName": "Customer One",
+    "receiverId": "user-2",
+    "receiverName": "Shipper One",
+    "message": "co toi",
+    "timestamp": "2026-01-12T04:17:57.203Z",
+    "read": true
+  },
+  {
+    "id": "msg-f4592cd5-f42b-47a2-a123-18f42e0e17e7",
+    "senderId": "user-2",
+    "senderName": "Shipper One",
+    "receiverId": "user-1",
+    "receiverName": "Admin User",
+    "message": "@customer1",
+    "timestamp": "2026-01-12T04:18:38.441Z",
+    "read": true
+  }
+]

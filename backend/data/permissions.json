@@ -1,0 +1,48 @@
+[
+  {
+    "id": "perm-1",
+    "key": "view_dashboard",
+    "description": "View dashboard"
+  },
+  {
+    "id": "perm-2",
+    "key": "view_users",
+    "description": "View users"
+  },
+  {
+    "id": "perm-3",
+    "key": "edit_users",
+    "description": "Edit users"
+  },
+  {
+    "id": "perm-4",
+    "key": "view_orders",
+    "description": "View orders"
+  },
+  {
+    "id": "perm-5",
+    "key": "edit_orders",
+    "description": "Edit orders"
+  },
+  {
+    "id": "perm-6",
+    "key": "view_shippers",
+    "description": "View shippers"
+  },
+  {
+    "id": "perm-7",
+    "key": "edit_shippers",
+    "description": "Edit shippers"
+  },
+  {
+    "id": "perm-8",
+    "key": "view_routes",
+    "description": "View routes"
+  },
+  {
+    "id": "perm-9",
+    "key": "edit_routes",
+    "description": "Edit routes"
+  }
+]
+

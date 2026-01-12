@@ -1,0 +1,36 @@
+[
+  {
+    "id": "user-1",
+    "username": "admin",
+    "password": "$2a$10$w1fS../saxCw6B78eRl6KOlmgSu4A5QlUc9IFoDeUyi7Yy6tmxrQm",
+    "email": "admin@example.com",
+    "fullName": "Admin User",
+    "role": "admin",
+    "permissions": ["view_users", "edit_users", "view_orders", "edit_orders", "view_shippers", "edit_shippers", "view_routes", "edit_routes"],
+    "createdAt": "2026-01-01T00:00:00.000Z",
+    "status": "active"
+  },
+  {
+    "id": "user-2",
+    "username": "shipper1",
+    "password": "$2a$10$w1fS../saxCw6B78eRl6KOlmgSu4A5QlUc9IFoDeUyi7Yy6tmxrQm",
+    "email": "shipper1@example.com",
+    "fullName": "Shipper One",
+    "role": "shipper",
+    "permissions": ["view_orders", "edit_orders", "view_routes"],
+    "createdAt": "2026-01-01T00:00:00.000Z",
+    "status": "active"
+  },
+  {
+    "id": "user-3",
+    "username": "customer1",
+    "password": "$2a$10$w1fS../saxCw6B78eRl6KOlmgSu4A5QlUc9IFoDeUyi7Yy6tmxrQm",
+    "email": "customer1@example.com",
+    "fullName": "Customer One",
+    "role": "customer",
+    "permissions": ["view_orders"],
+    "createdAt": "2026-01-01T00:00:00.000Z",
+    "status": "active"
+  }
+]
+

@@ -1,0 +1,2949 @@
+[
+  {
+    "id": "order-40",
+    "orderNumber": "ORD-2026-040",
+    "customerId": "user-5",
+    "customerName": "Phan Van Phuc",
+    "customerPhone": "+84902621911",
+    "pickupLocation": {
+      "address": "814 Ly Tu Trong, Binh Tan, HCMC",
+      "lat": 10.755302,
+      "lng": 106.668378
+    },
+    "deliveryLocation": {
+      "address": "200 Hoang Van Thu, Phu Nhuan, HCMC",
+      "lat": 10.799989,
+      "lng": 106.695555
+    },
+    "items": [
+      {
+        "name": "Sony WH-1000XM5",
+        "quantity": 3,
+        "price": 8500000
+      }
+    ],
+    "totalAmount": 25500000,
+    "shipperId": "shipper-1",
+    "status": "completed",
+    "createdAt": "2026-01-10T05:11:56.149Z",
+    "updatedAt": "2026-01-10T05:53:34.386Z",
+    "completedAt": "2026-01-10T07:00:44.617Z"
+  },
+  {
+    "id": "order-44",
+    "orderNumber": "ORD-2026-044",
+    "customerId": "user-4",
+    "customerName": "Le Van Cuong",
+    "customerPhone": "+84905352208",
+    "pickupLocation": {
+      "address": "251 Hoang Van Thu, Go Vap, HCMC",
+      "lat": 10.794991,
+      "lng": 106.62381
+    },
+    "deliveryLocation": {
+      "address": "905 Cong Hoa, District 4, HCMC",
+      "lat": 10.792319,
+      "lng": 106.67733
+    },
+    "items": [
+      {
+        "name": "Rolex Submariner",
+        "quantity": 3,
+        "price": 250000000
+      }
+    ],
+    "totalAmount": 750000000,
+    "shipperId": "shipper-1",
+    "status": "completed",
+    "createdAt": "2026-01-07T17:59:38.815Z",
+    "updatedAt": "2026-01-07T18:25:59.655Z",
+    "completedAt": "2026-01-07T19:09:29.882Z"
+  },
+  {
+    "id": "order-23",
+    "orderNumber": "ORD-2026-023",
+    "customerId": "user-6",
+    "customerName": "Hoang Van Em",
+    "customerPhone": "+84908244704",
+    "pickupLocation": {
+      "address": "641 Tran Hung Dao, Tan Phu, HCMC",
+      "lat": 10.794275,
+      "lng": 106.693886
+    },
+    "deliveryLocation": {
+      "address": "528 Dien Bien Phu, District 3, HCMC",
+      "lat": 10.804417,
+      "lng": 106.613341
+    },
+    "items": [
+      {
+        "name": "Laptop Dell XPS 13",
+        "quantity": 2,
+        "price": 25000000
+      }
+    ],
+    "totalAmount": 50000000,
+    "shipperId": "shipper-2",
+    "status": "in_progress",
+    "createdAt": "2026-01-07T14:44:30.682Z",
+    "updatedAt": "2026-01-07T15:26:51.858Z"
+  },
+  {
+    "id": "order-58",
+    "orderNumber": "ORD-2026-058",
+    "customerId": "user-9",
+    "customerName": "Do Thi Quynh",
+    "customerPhone": "+84906953170",
+    "pickupLocation": {
+      "address": "272 Le Van Viet, District 2, HCMC",
+      "lat": 10.790476,
+      "lng": 106.616338
+    },
+    "deliveryLocation": {
+      "address": "478 Tran Hung Dao, District 2, HCMC",
+      "lat": 10.80705,
+      "lng": 106.687511
+    },
+    "items": [
+      {
+        "name": "Canon EOS R6",
+        "quantity": 2,
+        "price": 42000000
+      }
+    ],
+    "totalAmount": 84000000,
+    "shipperId": "shipper-2",
+    "status": "completed",
+    "createdAt": "2026-01-07T09:33:25.303Z",
+    "updatedAt": "2026-01-07T10:08:33.201Z",
+    "completedAt": "2026-01-07T10:05:41.099Z"
+  },
+  {
+    "id": "order-84",
+    "orderNumber": "ORD-2026-084",
+    "customerId": "user-5",
+    "customerName": "Le Van Cuong",
+    "customerPhone": "+84906939347",
+    "pickupLocation": {
+      "address": "493 Le Van Viet, District 10, HCMC",
+      "lat": 10.80867,
+      "lng": 106.672228
+    },
+    "deliveryLocation": {
+      "address": "716 Xa Lo Ha Noi, District 10, HCMC",
+      "lat": 10.789306,
+      "lng": 106.680941
+    },
+    "items": [
+      {
+        "name": "iPhone 15 Pro Max",
+        "quantity": 2,
+        "price": 35000000
+      }
+    ],
+    "totalAmount": 70000000,
+    "shipperId": null,
+    "status": "pending",
+    "createdAt": "2026-01-04T12:13:04.650Z",
+    "updatedAt": "2026-01-04T13:02:57.264Z"
+  },
+  {
+    "id": "order-67",
+    "orderNumber": "ORD-2026-067",
+    "customerId": "user-6",
+    "customerName": "Truong Van Minh",
+    "customerPhone": "+84904914693",
+    "pickupLocation": {
+      "address": "339 Dien Bien Phu, District 6, HCMC",
+      "lat": 10.750632,
+      "lng": 106.702381
+    },
+    "deliveryLocation": {
+      "address": "550 Cong Hoa, District 7, HCMC",
+      "lat": 10.798506,
+      "lng": 106.644415
+    },
+    "items": [
+      {
+        "name": "Sony WH-1000XM5",
+        "quantity": 2,
+        "price": 8500000
+      }
+    ],
+    "totalAmount": 17000000,
+    "shipperId": "shipper-1",
+    "status": "in_progress",
+    "createdAt": "2026-01-04T11:15:19.891Z",
+    "updatedAt": "2026-01-04T11:43:42.111Z"
+  },
+  {
+    "id": "order-22",
+    "orderNumber": "ORD-2026-022",
+    "customerId": "user-11",
+    "customerName": "Vo Thi Giang",
+    "customerPhone": "+84901249999",
+    "pickupLocation": {
+      "address": "833 Pham Van Dong, District 7, HCMC",
+      "lat": 10.753649,
+      "lng": 106.632372
+    },
+    "deliveryLocation": {
+      "address": "940 Dien Bien Phu, District 3, HCMC",
+      "lat": 10.805644,
+      "lng": 106.612351
+    },
+    "items": [
+      {
+        "name": "Samsung Smart TV 55\"",
+        "quantity": 2,
+        "price": 15000000
+      }
+    ],
+    "totalAmount": 30000000,
+    "shipperId": "shipper-2",
+    "status": "completed",
+    "createdAt": "2026-01-04T07:07:08.405Z",
+    "updatedAt": "2026-01-04T07:21:13.370Z",
+    "completedAt": "2026-01-04T07:44:37.389Z"
+  },
+  {
+    "id": "order-3",
+    "orderNumber": "ORD-2026-003",
+    "customerId": "user-5",
+    "customerName": "Tran Thi Binh",
+    "customerPhone": "+84903445603",
+    "pickupLocation": {
+      "address": "58 Le Van Viet, Tan Binh, HCMC",
+      "lat": 10.796301,
+      "lng": 106.671773
+    },
+    "deliveryLocation": {
+      "address": "150 Xa Lo Ha Noi, District 3, HCMC",
+      "lat": 10.795328,
+      "lng": 106.625486
+    },
+    "items": [
+      {
+        "name": "Louis Vuitton Wallet",
+        "quantity": 3,
+        "price": 12000000
+      }
+    ],
+    "totalAmount": 36000000,
+    "shipperId": "shipper-2",
+    "status": "completed",
+    "createdAt": "2026-01-03T16:16:10.808Z",
+    "updatedAt": "2026-01-03T17:14:08.024Z",
+    "completedAt": "2026-01-03T16:33:16.457Z"
+  },
+  {
+    "id": "order-73",
+    "orderNumber": "ORD-2026-073",
+    "customerId": "user-12",
+    "customerName": "Nguyen Van An",
+    "customerPhone": "+84906120443",
+    "pickupLocation": {
+      "address": "339 Nguyen Thi Minh Khai, District 10, HCMC",
+      "lat": 10.742799,
+      "lng": 106.708368
+    },
+    "deliveryLocation": {
+      "address": "740 Phan Van Tri, District 7, HCMC",
+      "lat": 10.795777,
+      "lng": 106.653967
+    },
+    "items": [
+      {
+        "name": "Adidas Ultraboost",
+        "quantity": 3,
+        "price": 3800000
+      }
+    ],
+    "totalAmount": 11400000,
+    "shipperId": "shipper-1",
+    "status": "cancelled",
+    "createdAt": "2026-01-03T10:35:06.630Z",
+    "updatedAt": "2026-01-03T11:16:01.752Z"
+  },
+  {
+    "id": "order-13",
+    "orderNumber": "ORD-2026-013",
+    "customerId": "user-3",
+    "customerName": "Trinh Van Son",
+    "customerPhone": "+84904988977",
+    "pickupLocation": {
+      "address": "398 Phan Van Tri, District 10, HCMC",
+      "lat": 10.772069,
+      "lng": 106.703672
+    },
+    "deliveryLocation": {
+      "address": "905 Pham Van Dong, Tan Binh, HCMC",
+      "lat": 10.718878,
+      "lng": 106.6261
+    },
+    "items": [
+      {
+        "name": "Coffee Maker Delonghi",
+        "quantity": 2,
+        "price": 7500000
+      }
+    ],
+    "totalAmount": 15000000,
+    "shipperId": "shipper-1",
+    "status": "completed",
+    "createdAt": "2026-01-02T19:36:34.753Z",
+    "updatedAt": "2026-01-02T19:54:17.406Z",
+    "completedAt": "2026-01-02T19:47:45.239Z"
+  },
+  {
+    "id": "order-93",
+    "orderNumber": "ORD-2026-093",
+    "customerId": "user-8",
+    "customerName": "Vo Thi Giang",
+    "customerPhone": "+84906986372",
+    "pickupLocation": {
+      "address": "28 Nguyen Van Cu, Binh Tan, HCMC",
+      "lat": 10.781399,
+      "lng": 106.685594
+    },
+    "deliveryLocation": {
+      "address": "76 Le Van Viet, District 6, HCMC",
+      "lat": 10.730083,
+      "lng": 106.688685
+    },
+    "items": [
+      {
+        "name": "iPad Air M2",
+        "quantity": 2,
+        "price": 18000000
+      }
+    ],
+    "totalAmount": 36000000,
+    "shipperId": "shipper-2",
+    "status": "cancelled",
+    "createdAt": "2026-01-02T07:23:11.965Z",
+    "updatedAt": "2026-01-02T08:11:24.397Z"
+  },
+  {
+    "id": "order-34",
+    "orderNumber": "ORD-2026-034",
+    "customerId": "user-9",
+    "customerName": "Pham Thi Dung",
+    "customerPhone": "+84909773113",
+    "pickupLocation": {
+      "address": "6 Tran Hung Dao, District 2, HCMC",
+      "lat": 10.779796,
+      "lng": 106.62745
+    },
+    "deliveryLocation": {
+      "address": "55 Dien Bien Phu, District 2, HCMC",
+      "lat": 10.804258,
+      "lng": 106.615136
+    },
+    "items": [
+      {
+        "name": "iPhone 15 Pro Max",
+        "quantity": 2,
+        "price": 35000000
+      }
+    ],
+    "totalAmount": 70000000,
+    "shipperId": null,
+    "status": "pending",
+    "createdAt": "2026-01-02T00:26:03.056Z",
+    "updatedAt": "2026-01-02T01:20:23.173Z"
+  },
+  {
+    "id": "order-24",
+    "orderNumber": "ORD-2026-024",
+    "customerId": "user-7",
+    "customerName": "Pham Thi Dung",
+    "customerPhone": "+84907876769",
+    "pickupLocation": {
+      "address": "943 Quang Trung, Binh Tan, HCMC",
+      "lat": 10.776488,
+      "lng": 106.686052
+    },
+    "deliveryLocation": {
+      "address": "502 Vo Van Tan, District 4, HCMC",
+      "lat": 10.773457,
+      "lng": 106.65516
+    },
+    "items": [
+      {
+        "name": "AirPods Pro",
+        "quantity": 2,
+        "price": 6500000
+      }
+    ],
+    "totalAmount": 13000000,
+    "shipperId": "shipper-1",
+    "status": "completed",
+    "createdAt": "2026-01-01T22:48:32.571Z",
+    "updatedAt": "2026-01-01T23:23:47.479Z",
+    "completedAt": "2026-01-02T00:10:22.535Z"
+  },
+  {
+    "id": "order-85",
+    "orderNumber": "ORD-2026-085",
+    "customerId": "user-10",
+    "customerName": "Do Thi Quynh",
+    "customerPhone": "+84903646855",
+    "pickupLocation": {
+      "address": "390 Le Van Viet, District 5, HCMC",
+      "lat": 10.757061,
+      "lng": 106.620141
+    },
+    "deliveryLocation": {
+      "address": "972 Le Loi, Binh Tan, HCMC",
+      "lat": 10.727576,
+      "lng": 106.660359
+    },
+    "items": [
+      {
+        "name": "Rolex Submariner",
+        "quantity": 1,
+        "price": 250000000
+      }
+    ],
+    "totalAmount": 250000000,
+    "shipperId": "shipper-2",
+    "status": "completed",
+    "createdAt": "2026-01-01T18:08:40.160Z",
+    "updatedAt": "2026-01-01T18:29:53.373Z",
+    "completedAt": "2026-01-01T19:54:12.800Z"
+  },
+  {
+    "id": "order-36",
+    "orderNumber": "ORD-2026-036",
+    "customerId": "user-11",
+    "customerName": "Dang Van Hai",
+    "customerPhone": "+84903633873",
+    "pickupLocation": {
+      "address": "823 Dien Bien Phu, District 7, HCMC",
+      "lat": 10.776772,
+      "lng": 106.674409
+    },
+    "deliveryLocation": {
+      "address": "160 Hai Ba Trung, District 1, HCMC",
+      "lat": 10.741474,
+      "lng": 106.690618
+    },
+    "items": [
+      {
+        "name": "iPhone 15 Pro Max",
+        "quantity": 1,
+        "price": 35000000
+      }
+    ],
+    "totalAmount": 35000000,
+    "shipperId": "shipper-2",
+    "status": "cancelled",
+    "createdAt": "2025-12-31T11:11:27.197Z",
+    "updatedAt": "2025-12-31T12:10:59.633Z"
+  },
+  {
+    "id": "order-98",
+    "orderNumber": "ORD-2026-098",
+    "customerId": "user-6",
+    "customerName": "Do Thi Quynh",
+    "customerPhone": "+84907734713",
+    "pickupLocation": {
+      "address": "483 Le Loi, Go Vap, HCMC",
+      "lat": 10.771687,
+      "lng": 106.64376
+    },
+    "deliveryLocation": {
+      "address": "843 Le Van Viet, Binh Thanh, HCMC",
+      "lat": 10.759619,
+      "lng": 106.701066
+    },
+    "items": [
+      {
+        "name": "Louis Vuitton Wallet",
+        "quantity": 3,
+        "price": 12000000
+      }
+    ],
+    "totalAmount": 36000000,
+    "shipperId": "shipper-2",
+    "status": "cancelled",
+    "createdAt": "2025-12-31T00:44:48.867Z",
+    "updatedAt": "2025-12-31T01:39:43.633Z"
+  },
+  {
+    "id": "order-76",
+    "orderNumber": "ORD-2026-076",
+    "customerId": "user-3",
+    "customerName": "Tran Thi Binh",
+    "customerPhone": "+84905337496",
+    "pickupLocation": {
+      "address": "997 Ly Tu Trong, District 7, HCMC",
+      "lat": 10.772729,
+      "lng": 106.651898
+    },
+    "deliveryLocation": {
+      "address": "332 Nguyen Van Cu, District 1, HCMC",
+      "lat": 10.797609,
+      "lng": 106.611299
+    },
+    "items": [
+      {
+        "name": "Canon EOS R6",
+        "quantity": 2,
+        "price": 42000000
+      }
+    ],
+    "totalAmount": 84000000,
+    "shipperId": "shipper-2",
+    "status": "completed",
+    "createdAt": "2025-12-29T14:51:55.514Z",
+    "updatedAt": "2025-12-29T15:21:31.243Z",
+    "completedAt": "2025-12-29T16:08:07.375Z"
+  },
+  {
+    "id": "order-18",
+    "orderNumber": "ORD-2026-018",
+    "customerId": "user-5",
+    "customerName": "Ngo Van Khoa",
+    "customerPhone": "+84901979478",
+    "pickupLocation": {
+      "address": "665 Ly Tu Trong, Tan Binh, HCMC",
+      "lat": 10.770083,
+      "lng": 106.614928
+    },
+    "deliveryLocation": {
+      "address": "539 Pasteur, Tan Binh, HCMC",
+      "lat": 10.800834,
+      "lng": 106.700999
+    },
+    "items": [
+      {
+        "name": "Samsung Galaxy S24",
+        "quantity": 2,
+        "price": 22000000
+      }
+    ],
+    "totalAmount": 44000000,
+    "shipperId": null,
+    "status": "pending",
+    "createdAt": "2025-12-28T21:46:35.070Z",
+    "updatedAt": "2025-12-28T22:24:21.104Z"
+  },
+  {
+    "id": "order-5",
+    "orderNumber": "ORD-2026-005",
+    "customerId": "user-6",
+    "customerName": "Vo Thi Giang",
+    "customerPhone": "+84906826256",
+    "pickupLocation": {
+      "address": "30 Le Loi, District 7, HCMC",
+      "lat": 10.73829,
+      "lng": 106.683979
+    },
+    "deliveryLocation": {
+      "address": "358 Nguyen Thi Minh Khai, Thu Duc, HCMC",
+      "lat": 10.71275,
+      "lng": 106.700086
+    },
+    "items": [
+      {
+        "name": "Coffee Maker Delonghi",
+        "quantity": 1,
+        "price": 7500000
+      }
+    ],
+    "totalAmount": 7500000,
+    "shipperId": "shipper-1",
+    "status": "completed",
+    "createdAt": "2025-12-28T16:57:59.867Z",
+    "updatedAt": "2025-12-28T17:34:57.669Z",
+    "completedAt": "2025-12-28T17:03:30.299Z"
+  },
+  {
+    "id": "order-64",
+    "orderNumber": "ORD-2026-064",
+    "customerId": "user-6",
+    "customerName": "Hoang Van Em",
+    "customerPhone": "+84900915899",
+    "pickupLocation": {
+      "address": "39 Ly Tu Trong, Tan Phu, HCMC",
+      "lat": 10.80558,
+      "lng": 106.674923
+    },
+    "deliveryLocation": {
+      "address": "312 Vo Van Tan, District 2, HCMC",
+      "lat": 10.802559,
+      "lng": 106.68192
+    },
+    "items": [
+      {
+        "name": "Louis Vuitton Wallet",
+        "quantity": 3,
+        "price": 12000000
+      }
+    ],
+    "totalAmount": 36000000,
+    "shipperId": null,
+    "status": "pending",
+    "createdAt": "2025-12-27T17:30:35.825Z",
+    "updatedAt": "2025-12-27T18:16:12.444Z"
+  },
+  {
+    "id": "order-50",
+    "orderNumber": "ORD-2026-050",
+    "customerId": "user-10",
+    "customerName": "Mai Thi Thao",
+    "customerPhone": "+84904030223",
+    "pickupLocation": {
+      "address": "591 Ly Tu Trong, Phu Nhuan, HCMC",
+      "lat": 10.75769,
+      "lng": 106.683384
+    },
+    "deliveryLocation": {
+      "address": "917 Vo Van Tan, Go Vap, HCMC",
+      "lat": 10.71618,
+      "lng": 106.653435
+    },
+    "items": [
+      {
+        "name": "Rolex Submariner",
+        "quantity": 1,
+        "price": 250000000
+      }
+    ],
+    "totalAmount": 250000000,
+    "shipperId": "shipper-1",
+    "status": "cancelled",
+    "createdAt": "2025-12-26T15:17:06.887Z",
+    "updatedAt": "2025-12-26T15:46:45.564Z"
+  },
+  {
+    "id": "order-54",
+    "orderNumber": "ORD-2026-054",
+    "customerId": "user-3",
+    "customerName": "Truong Van Minh",
+    "customerPhone": "+84909873607",
+    "pickupLocation": {
+      "address": "852 Nguyen Thi Minh Khai, District 6, HCMC",
+      "lat": 10.795216,
+      "lng": 106.615037
+    },
+    "deliveryLocation": {
+      "address": "108 Nguyen Hue, Tan Binh, HCMC",
+      "lat": 10.724505,
+      "lng": 106.613563
+    },
+    "items": [
+      {
+        "name": "Samsung Smart TV 55\"",
+        "quantity": 1,
+        "price": 15000000
+      }
+    ],
+    "totalAmount": 15000000,
+    "shipperId": "shipper-2",
+    "status": "completed",
+    "createdAt": "2025-12-26T14:35:59.737Z",
+    "updatedAt": "2025-12-26T14:42:27.828Z",
+    "completedAt": "2025-12-26T15:46:09.467Z"
+  },
+  {
+    "id": "order-25",
+    "orderNumber": "ORD-2026-025",
+    "customerId": "user-7",
+    "customerName": "Bui Thi Hoa",
+    "customerPhone": "+84909718949",
+    "pickupLocation": {
+      "address": "885 Xa Lo Ha Noi, Phu Nhuan, HCMC",
+      "lat": 10.735339,
+      "lng": 106.661239
+    },
+    "deliveryLocation": {
+      "address": "799 Le Loi, District 10, HCMC",
+      "lat": 10.769084,
+      "lng": 106.683548
+    },
+    "items": [
+      {
+        "name": "Samsung Galaxy S24",
+        "quantity": 3,
+        "price": 22000000
+      }
+    ],
+    "totalAmount": 66000000,
+    "shipperId": "shipper-2",
+    "status": "completed",
+    "createdAt": "2025-12-26T08:03:48.339Z",
+    "updatedAt": "2025-12-26T08:35:31.951Z",
+    "completedAt": "2025-12-26T09:24:03.630Z"
+  },
+  {
+    "id": "order-6",
+    "orderNumber": "ORD-2026-006",
+    "customerId": "user-4",
+    "customerName": "Tran Thi Binh",
+    "customerPhone": "+84906014513",
+    "pickupLocation": {
+      "address": "632 Xa Lo Ha Noi, Tan Binh, HCMC",
+      "lat": 10.723346,
+      "lng": 106.70477
+    },
+    "deliveryLocation": {
+      "address": "900 Vo Van Tan, Binh Tan, HCMC",
+      "lat": 10.81165,
+      "lng": 106.615338
+    },
+    "items": [
+      {
+        "name": "Canon EOS R6",
+        "quantity": 1,
+        "price": 42000000
+      }
+    ],
+    "totalAmount": 42000000,
+    "shipperId": "shipper-1",
+    "status": "completed",
+    "createdAt": "2025-12-25T03:39:13.111Z",
+    "updatedAt": "2025-12-25T04:28:46.067Z",
+    "completedAt": "2025-12-25T04:49:40.081Z"
+  },
+  {
+    "id": "order-20",
+    "orderNumber": "ORD-2026-020",
+    "customerId": "user-7",
+    "customerName": "Truong Van Minh",
+    "customerPhone": "+84907962852",
+    "pickupLocation": {
+      "address": "909 Vo Thi Sau, Binh Tan, HCMC",
+      "lat": 10.76497,
+      "lng": 106.649385
+    },
+    "deliveryLocation": {
+      "address": "854 Cong Hoa, Tan Phu, HCMC",
+      "lat": 10.736077,
+      "lng": 106.626502
+    },
+    "items": [
+      {
+        "name": "Canon EOS R6",
+        "quantity": 3,
+        "price": 42000000
+      }
+    ],
+    "totalAmount": 126000000,
+    "shipperId": "shipper-2",
+    "status": "completed",
+    "createdAt": "2025-12-24T14:19:15.868Z",
+    "updatedAt": "2025-12-24T14:47:45.357Z",
+    "completedAt": "2025-12-24T14:37:56.989Z"
+  },
+  {
+    "id": "order-88",
+    "orderNumber": "ORD-2026-088",
+    "customerId": "user-4",
+    "customerName": "Le Van Cuong",
+    "customerPhone": "+84907571963",
+    "pickupLocation": {
+      "address": "397 Le Loi, Thu Duc, HCMC",
+      "lat": 10.764903,
+      "lng": 106.619301
+    },
+    "deliveryLocation": {
+      "address": "321 Nguyen Van Cu, Binh Tan, HCMC",
+      "lat": 10.804846,
+      "lng": 106.642335
+    },
+    "items": [
+      {
+        "name": "Laptop Dell XPS 13",
+        "quantity": 1,
+        "price": 25000000
+      }
+    ],
+    "totalAmount": 25000000,
+    "shipperId": null,
+    "status": "pending",
+    "createdAt": "2025-12-24T02:28:17.511Z",
+    "updatedAt": "2025-12-24T02:49:38.219Z"
+  },
+  {
+    "id": "order-74",
+    "orderNumber": "ORD-2026-074",
+    "customerId": "user-6",
+    "customerName": "Bui Thi Hoa",
+    "customerPhone": "+84904327351",
+    "pickupLocation": {
+      "address": "192 Dien Bien Phu, District 6, HCMC",
+      "lat": 10.72007,
+      "lng": 106.663626
+    },
+    "deliveryLocation": {
+      "address": "424 Vo Van Tan, District 1, HCMC",
+      "lat": 10.786759,
+      "lng": 106.698233
+    },
+    "items": [
+      {
+        "name": "MacBook Air M3",
+        "quantity": 2,
+        "price": 32000000
+      }
+    ],
+    "totalAmount": 64000000,
+    "shipperId": "shipper-2",
+    "status": "completed",
+    "createdAt": "2025-12-23T01:54:45.148Z",
+    "updatedAt": "2025-12-23T02:43:51.345Z",
+    "completedAt": "2025-12-23T03:12:58.805Z"
+  },
+  {
+    "id": "order-10",
+    "orderNumber": "ORD-2026-010",
+    "customerId": "user-6",
+    "customerName": "Duong Thi Lan",
+    "customerPhone": "+84906931864",
+    "pickupLocation": {
+      "address": "431 Quang Trung, Phu Nhuan, HCMC",
+      "lat": 10.717965,
+      "lng": 106.658375
+    },
+    "deliveryLocation": {
+      "address": "631 Nguyen Thi Minh Khai, Binh Thanh, HCMC",
+      "lat": 10.799092,
+      "lng": 106.663891
+    },
+    "items": [
+      {
+        "name": "Apple Watch Series 9",
+        "quantity": 3,
+        "price": 12000000
+      }
+    ],
+    "totalAmount": 36000000,
+    "shipperId": "shipper-1",
+    "status": "completed",
+    "createdAt": "2025-12-22T14:11:45.781Z",
+    "updatedAt": "2025-12-22T14:13:56.340Z",
+    "completedAt": "2025-12-22T14:49:02.490Z"
+  },
+  {
+    "id": "order-29",
+    "orderNumber": "ORD-2026-029",
+    "customerId": "user-6",
+    "customerName": "Le Van Cuong",
+    "customerPhone": "+84908294671",
+    "pickupLocation": {
+      "address": "50 Tran Hung Dao, Tan Phu, HCMC",
+      "lat": 10.732302,
+      "lng": 106.615976
+    },
+    "deliveryLocation": {
+      "address": "7 Nguyen Hue, District 2, HCMC",
+      "lat": 10.744684,
+      "lng": 106.620708
+    },
+    "items": [
+      {
+        "name": "AirPods Pro",
+        "quantity": 1,
+        "price": 6500000
+      }
+    ],
+    "totalAmount": 6500000,
+    "shipperId": null,
+    "status": "pending",
+    "createdAt": "2025-12-21T20:47:12.207Z",
+    "updatedAt": "2025-12-21T21:14:48.874Z"
+  },
+  {
+    "id": "order-27",
+    "orderNumber": "ORD-2026-027",
+    "customerId": "user-5",
+    "customerName": "Vo Thi Giang",
+    "customerPhone": "+84900157215",
+    "pickupLocation": {
+      "address": "232 Hoang Van Thu, District 6, HCMC",
+      "lat": 10.753298,
+      "lng": 106.671018
+    },
+    "deliveryLocation": {
+      "address": "59 Vo Van Tan, District 5, HCMC",
+      "lat": 10.721184,
+      "lng": 106.694592
+    },
+    "items": [
+      {
+        "name": "Laptop Dell XPS 13",
+        "quantity": 3,
+        "price": 25000000
+      }
+    ],
+    "totalAmount": 75000000,
+    "shipperId": "shipper-1",
+    "status": "cancelled",
+    "createdAt": "2025-12-20T17:07:27.582Z",
+    "updatedAt": "2025-12-20T17:48:16.689Z"
+  },
+  {
+    "id": "order-99",
+    "orderNumber": "ORD-2026-099",
+    "customerId": "user-8",
+    "customerName": "Ly Thi Nga",
+    "customerPhone": "+84901282152",
+    "pickupLocation": {
+      "address": "862 Quang Trung, Thu Duc, HCMC",
+      "lat": 10.737979,
+      "lng": 106.70126
+    },
+    "deliveryLocation": {
+      "address": "37 Vo Van Tan, District 10, HCMC",
+      "lat": 10.808865,
+      "lng": 106.653431
+    },
+    "items": [
+      {
+        "name": "Louis Vuitton Wallet",
+        "quantity": 2,
+        "price": 12000000
+      }
+    ],
+    "totalAmount": 24000000,
+    "shipperId": "shipper-1",
+    "status": "completed",
+    "createdAt": "2025-12-20T07:11:21.229Z",
+    "updatedAt": "2025-12-20T07:55:24.600Z",
+    "completedAt": "2025-12-20T08:31:10.415Z"
+  },
+  {
+    "id": "order-83",
+    "orderNumber": "ORD-2026-083",
+    "customerId": "user-9",
+    "customerName": "Pham Thi Dung",
+    "customerPhone": "+84904128873",
+    "pickupLocation": {
+      "address": "566 Hai Ba Trung, Tan Phu, HCMC",
+      "lat": 10.770929,
+      "lng": 106.625299
+    },
+    "deliveryLocation": {
+      "address": "828 Phan Van Tri, District 3, HCMC",
+      "lat": 10.738128,
+      "lng": 106.642892
+    },
+    "items": [
+      {
+        "name": "Sony WH-1000XM5",
+        "quantity": 3,
+        "price": 8500000
+      }
+    ],
+    "totalAmount": 25500000,
+    "shipperId": null,
+    "status": "pending",
+    "createdAt": "2025-12-19T03:06:00.438Z",
+    "updatedAt": "2025-12-19T03:47:16.345Z"
+  },
+  {
+    "id": "order-47",
+    "orderNumber": "ORD-2026-047",
+    "customerId": "user-6",
+    "customerName": "Bui Thi Hoa",
+    "customerPhone": "+84900933349",
+    "pickupLocation": {
+      "address": "585 Hai Ba Trung, Tan Phu, HCMC",
+      "lat": 10.714079,
+      "lng": 106.68449
+    },
+    "deliveryLocation": {
+      "address": "521 Nguyen Thi Minh Khai, Tan Phu, HCMC",
+      "lat": 10.770884,
+      "lng": 106.618177
+    },
+    "items": [
+      {
+        "name": "Samsung Galaxy S24",
+        "quantity": 2,
+        "price": 22000000
+      }
+    ],
+    "totalAmount": 44000000,
+    "shipperId": "shipper-1",
+    "status": "completed",
+    "createdAt": "2025-12-18T16:55:20.863Z",
+    "updatedAt": "2025-12-18T17:06:06.167Z",
+    "completedAt": "2025-12-18T17:14:41.234Z"
+  },
+  {
+    "id": "order-32",
+    "orderNumber": "ORD-2026-032",
+    "customerId": "user-7",
+    "customerName": "Ly Thi Nga",
+    "customerPhone": "+84905564408",
+    "pickupLocation": {
+      "address": "858 Xa Lo Ha Noi, Tan Binh, HCMC",
+      "lat": 10.800408,
+      "lng": 106.649151
+    },
+    "deliveryLocation": {
+      "address": "955 Le Loi, District 3, HCMC",
+      "lat": 10.772077,
+      "lng": 106.645447
+    },
+    "items": [
+      {
+        "name": "Sony WH-1000XM5",
+        "quantity": 1,
+        "price": 8500000
+      }
+    ],
+    "totalAmount": 8500000,
+    "shipperId": null,
+    "status": "pending",
+    "createdAt": "2025-12-17T05:35:42.757Z",
+    "updatedAt": "2025-12-17T05:48:48.516Z"
+  },
+  {
+    "id": "order-19",
+    "orderNumber": "ORD-2026-019",
+    "customerId": "user-10",
+    "customerName": "Phan Van Phuc",
+    "customerPhone": "+84902205726",
+    "pickupLocation": {
+      "address": "961 Pham Van Dong, Binh Tan, HCMC",
+      "lat": 10.791251,
+      "lng": 106.648278
+    },
+    "deliveryLocation": {
+      "address": "659 Pasteur, Tan Phu, HCMC",
+      "lat": 10.775572,
+      "lng": 106.668516
+    },
+    "items": [
+      {
+        "name": "Nike Air Jordan",
+        "quantity": 3,
+        "price": 4500000
+      }
+    ],
+    "totalAmount": 13500000,
+    "shipperId": "shipper-2",
+    "status": "completed",
+    "createdAt": "2025-12-15T07:13:07.809Z",
+    "updatedAt": "2025-12-15T08:00:54.891Z",
+    "completedAt": "2025-12-15T07:14:38.146Z"
+  },
+  {
+    "id": "order-33",
+    "orderNumber": "ORD-2026-033",
+    "customerId": "user-3",
+    "customerName": "Dang Van Hai",
+    "customerPhone": "+84906256991",
+    "pickupLocation": {
+      "address": "291 Dien Bien Phu, Phu Nhuan, HCMC",
+      "lat": 10.799823,
+      "lng": 106.664974
+    },
+    "deliveryLocation": {
+      "address": "809 Hai Ba Trung, District 4, HCMC",
+      "lat": 10.768807,
+      "lng": 106.681201
+    },
+    "items": [
+      {
+        "name": "iPhone 15 Pro Max",
+        "quantity": 3,
+        "price": 35000000
+      }
+    ],
+    "totalAmount": 105000000,
+    "shipperId": "shipper-1",
+    "status": "completed",
+    "createdAt": "2025-12-15T04:35:19.135Z",
+    "updatedAt": "2025-12-15T05:24:04.035Z",
+    "completedAt": "2025-12-15T05:33:08.277Z"
+  },
+  {
+    "id": "order-8",
+    "orderNumber": "ORD-2026-008",
+    "customerId": "user-11",
+    "customerName": "Vo Thi Giang",
+    "customerPhone": "+84909122653",
+    "pickupLocation": {
+      "address": "288 Le Loi, District 7, HCMC",
+      "lat": 10.78718,
+      "lng": 106.657098
+    },
+    "deliveryLocation": {
+      "address": "772 Nguyen Hue, District 5, HCMC",
+      "lat": 10.802484,
+      "lng": 106.612513
+    },
+    "items": [
+      {
+        "name": "Apple Watch Series 9",
+        "quantity": 3,
+        "price": 12000000
+      }
+    ],
+    "totalAmount": 36000000,
+    "shipperId": "shipper-1",
+    "status": "cancelled",
+    "createdAt": "2025-12-15T01:08:46.038Z",
+    "updatedAt": "2025-12-15T01:27:33.164Z"
+  },
+  {
+    "id": "order-14",
+    "orderNumber": "ORD-2026-014",
+    "customerId": "user-12",
+    "customerName": "Vo Thi Giang",
+    "customerPhone": "+84907677705",
+    "pickupLocation": {
+      "address": "313 Quang Trung, Binh Thanh, HCMC",
+      "lat": 10.808419,
+      "lng": 106.621123
+    },
+    "deliveryLocation": {
+      "address": "823 Le Van Viet, Binh Tan, HCMC",
+      "lat": 10.795343,
+      "lng": 106.634543
+    },
+    "items": [
+      {
+        "name": "Canon EOS R6",
+        "quantity": 2,
+        "price": 42000000
+      }
+    ],
+    "totalAmount": 84000000,
+    "shipperId": "shipper-1",
+    "status": "completed",
+    "createdAt": "2025-12-14T13:58:45.182Z",
+    "updatedAt": "2025-12-14T14:24:43.172Z",
+    "completedAt": "2025-12-14T15:36:15.839Z"
+  },
+  {
+    "id": "order-63",
+    "orderNumber": "ORD-2026-063",
+    "customerId": "user-9",
+    "customerName": "Phan Van Phuc",
+    "customerPhone": "+84909117860",
+    "pickupLocation": {
+      "address": "857 Hoang Van Thu, District 4, HCMC",
+      "lat": 10.779822,
+      "lng": 106.649359
+    },
+    "deliveryLocation": {
+      "address": "70 Nguyen Thi Minh Khai, District 2, HCMC",
+      "lat": 10.80634,
+      "lng": 106.692635
+    },
+    "items": [
+      {
+        "name": "Apple Watch Series 9",
+        "quantity": 1,
+        "price": 12000000
+      }
+    ],
+    "totalAmount": 12000000,
+    "shipperId": null,
+    "status": "pending",
+    "createdAt": "2025-12-14T11:07:18.900Z",
+    "updatedAt": "2025-12-14T11:30:09.538Z"
+  },
+  {
+    "id": "order-43",
+    "orderNumber": "ORD-2026-043",
+    "customerId": "user-11",
+    "customerName": "Ngo Van Khoa",
+    "customerPhone": "+84903135073",
+    "pickupLocation": {
+      "address": "684 Xa Lo Ha Noi, District 4, HCMC",
+      "lat": 10.747061,
+      "lng": 106.640567
+    },
+    "deliveryLocation": {
+      "address": "533 Le Van Viet, District 1, HCMC",
+      "lat": 10.719684,
+      "lng": 106.690732
+    },
+    "items": [
+      {
+        "name": "AirPods Pro",
+        "quantity": 1,
+        "price": 6500000
+      }
+    ],
+    "totalAmount": 6500000,
+    "shipperId": "shipper-1",
+    "status": "in_progress",
+    "createdAt": "2025-12-14T08:40:57.796Z",
+    "updatedAt": "2025-12-14T08:51:33.975Z"
+  },
+  {
+    "id": "order-42",
+    "orderNumber": "ORD-2026-042",
+    "customerId": "user-5",
+    "customerName": "Ly Thi Nga",
+    "customerPhone": "+84901442385",
+    "pickupLocation": {
+      "address": "454 Phan Van Tri, Go Vap, HCMC",
+      "lat": 10.776256,
+      "lng": 106.665559
+    },
+    "deliveryLocation": {
+      "address": "746 Vo Van Tan, District 5, HCMC",
+      "lat": 10.788227,
+      "lng": 106.622256
+    },
+    "items": [
+      {
+        "name": "iPad Air M2",
+        "quantity": 2,
+        "price": 18000000
+      }
+    ],
+    "totalAmount": 36000000,
+    "shipperId": "shipper-2",
+    "status": "completed",
+    "createdAt": "2025-12-14T04:34:23.601Z",
+    "updatedAt": "2025-12-14T05:28:21.653Z",
+    "completedAt": "2025-12-14T06:31:35.567Z"
+  },
+  {
+    "id": "order-81",
+    "orderNumber": "ORD-2026-081",
+    "customerId": "user-11",
+    "customerName": "Duong Thi Lan",
+    "customerPhone": "+84908030411",
+    "pickupLocation": {
+      "address": "8 Xa Lo Ha Noi, Phu Nhuan, HCMC",
+      "lat": 10.773248,
+      "lng": 106.64832
+    },
+    "deliveryLocation": {
+      "address": "466 Nguyen Hue, District 4, HCMC",
+      "lat": 10.751602,
+      "lng": 106.640398
+    },
+    "items": [
+      {
+        "name": "Coffee Maker Delonghi",
+        "quantity": 2,
+        "price": 7500000
+      }
+    ],
+    "totalAmount": 15000000,
+    "shipperId": "shipper-2",
+    "status": "completed",
+    "createdAt": "2025-12-13T07:01:19.058Z",
+    "updatedAt": "2025-12-13T07:15:15.577Z",
+    "completedAt": "2025-12-13T07:32:15.307Z"
+  },
+  {
+    "id": "order-92",
+    "orderNumber": "ORD-2026-092",
+    "customerId": "user-3",
+    "customerName": "Le Van Cuong",
+    "customerPhone": "+84900210351",
+    "pickupLocation": {
+      "address": "355 Vo Thi Sau, Go Vap, HCMC",
+      "lat": 10.786631,
+      "lng": 106.693031
+    },
+    "deliveryLocation": {
+      "address": "522 Xa Lo Ha Noi, Binh Thanh, HCMC",
+      "lat": 10.76103,
+      "lng": 106.701353
+    },
+    "items": [
+      {
+        "name": "Sony WH-1000XM5",
+        "quantity": 1,
+        "price": 8500000
+      }
+    ],
+    "totalAmount": 8500000,
+    "shipperId": "shipper-2",
+    "status": "cancelled",
+    "createdAt": "2025-12-13T06:19:11.490Z",
+    "updatedAt": "2025-12-13T06:48:11.609Z"
+  },
+  {
+    "id": "order-66",
+    "orderNumber": "ORD-2026-066",
+    "customerId": "user-11",
+    "customerName": "Nguyen Van An",
+    "customerPhone": "+84905881116",
+    "pickupLocation": {
+      "address": "257 Nguyen Hue, Binh Tan, HCMC",
+      "lat": 10.734218,
+      "lng": 106.685152
+    },
+    "deliveryLocation": {
+      "address": "16 Quang Trung, District 10, HCMC",
+      "lat": 10.804152,
+      "lng": 106.69974
+    },
+    "items": [
+      {
+        "name": "Coffee Maker Delonghi",
+        "quantity": 2,
+        "price": 7500000
+      }
+    ],
+    "totalAmount": 15000000,
+    "shipperId": "shipper-2",
+    "status": "completed",
+    "createdAt": "2025-12-12T05:55:02.685Z",
+    "updatedAt": "2025-12-12T06:08:33.055Z",
+    "completedAt": "2025-12-12T06:04:49.836Z"
+  },
+  {
+    "id": "order-68",
+    "orderNumber": "ORD-2026-068",
+    "customerId": "user-12",
+    "customerName": "Vo Thi Giang",
+    "customerPhone": "+84900285908",
+    "pickupLocation": {
+      "address": "903 Tran Hung Dao, Go Vap, HCMC",
+      "lat": 10.765258,
+      "lng": 106.632408
+    },
+    "deliveryLocation": {
+      "address": "578 Tran Hung Dao, District 1, HCMC",
+      "lat": 10.730761,
+      "lng": 106.676206
+    },
+    "items": [
+      {
+        "name": "Rolex Submariner",
+        "quantity": 1,
+        "price": 250000000
+      }
+    ],
+    "totalAmount": 250000000,
+    "shipperId": "shipper-1",
+    "status": "cancelled",
+    "createdAt": "2025-12-12T01:02:00.494Z",
+    "updatedAt": "2025-12-12T01:39:02.788Z"
+  },
+  {
+    "id": "order-17",
+    "orderNumber": "ORD-2026-017",
+    "customerId": "user-11",
+    "customerName": "Mai Thi Thao",
+    "customerPhone": "+84901186639",
+    "pickupLocation": {
+      "address": "631 Quang Trung, Thu Duc, HCMC",
+      "lat": 10.736678,
+      "lng": 106.624552
+    },
+    "deliveryLocation": {
+      "address": "821 Le Van Viet, District 5, HCMC",
+      "lat": 10.726868,
+      "lng": 106.65597
+    },
+    "items": [
+      {
+        "name": "Laptop Dell XPS 13",
+        "quantity": 2,
+        "price": 25000000
+      }
+    ],
+    "totalAmount": 50000000,
+    "shipperId": "shipper-2",
+    "status": "completed",
+    "createdAt": "2025-12-08T22:42:34.404Z",
+    "updatedAt": "2025-12-08T23:21:23.362Z",
+    "completedAt": "2025-12-08T22:58:44.972Z"
+  },
+  {
+    "id": "order-41",
+    "orderNumber": "ORD-2026-041",
+    "customerId": "user-4",
+    "customerName": "Mai Thi Thao",
+    "customerPhone": "+84909250830",
+    "pickupLocation": {
+      "address": "863 Le Loi, District 1, HCMC",
+      "lat": 10.764732,
+      "lng": 106.672508
+    },
+    "deliveryLocation": {
+      "address": "808 Pasteur, District 2, HCMC",
+      "lat": 10.721604,
+      "lng": 106.632004
+    },
+    "items": [
+      {
+        "name": "Samsung Galaxy S24",
+        "quantity": 3,
+        "price": 22000000
+      }
+    ],
+    "totalAmount": 66000000,
+    "shipperId": null,
+    "status": "pending",
+    "createdAt": "2025-12-07T14:39:46.123Z",
+    "updatedAt": "2025-12-07T15:17:04.556Z"
+  },
+  {
+    "id": "order-46",
+    "orderNumber": "ORD-2026-046",
+    "customerId": "user-11",
+    "customerName": "Tran Thi Binh",
+    "customerPhone": "+84909534946",
+    "pickupLocation": {
+      "address": "345 Hai Ba Trung, District 6, HCMC",
+      "lat": 10.798529,
+      "lng": 106.623759
+    },
+    "deliveryLocation": {
+      "address": "11 Vo Thi Sau, Go Vap, HCMC",
+      "lat": 10.760453,
+      "lng": 106.612832
+    },
+    "items": [
+      {
+        "name": "Sony WH-1000XM5",
+        "quantity": 3,
+        "price": 8500000
+      }
+    ],
+    "totalAmount": 25500000,
+    "shipperId": "shipper-1",
+    "status": "completed",
+    "createdAt": "2025-12-06T01:56:21.385Z",
+    "updatedAt": "2025-12-06T02:03:57.847Z",
+    "completedAt": "2025-12-06T03:47:03.286Z"
+  },
+  {
+    "id": "order-57",
+    "orderNumber": "ORD-2026-057",
+    "customerId": "user-7",
+    "customerName": "Dang Van Hai",
+    "customerPhone": "+84906813037",
+    "pickupLocation": {
+      "address": "585 Vo Thi Sau, Thu Duc, HCMC",
+      "lat": 10.801427,
+      "lng": 106.664803
+    },
+    "deliveryLocation": {
+      "address": "326 Le Van Viet, Binh Tan, HCMC",
+      "lat": 10.767739,
+      "lng": 106.621979
+    },
+    "items": [
+      {
+        "name": "iPhone 15 Pro Max",
+        "quantity": 3,
+        "price": 35000000
+      }
+    ],
+    "totalAmount": 105000000,
+    "shipperId": "shipper-2",
+    "status": "in_progress",
+    "createdAt": "2025-12-05T08:07:26.246Z",
+    "updatedAt": "2025-12-05T08:38:55.609Z"
+  },
+  {
+    "id": "order-80",
+    "orderNumber": "ORD-2026-080",
+    "customerId": "user-7",
+    "customerName": "Vo Thi Giang",
+    "customerPhone": "+84907875889",
+    "pickupLocation": {
+      "address": "647 Vo Thi Sau, Tan Binh, HCMC",
+      "lat": 10.755857,
+      "lng": 106.660522
+    },
+    "deliveryLocation": {
+      "address": "776 Pasteur, Binh Tan, HCMC",
+      "lat": 10.783443,
+      "lng": 106.668621
+    },
+    "items": [
+      {
+        "name": "Adidas Ultraboost",
+        "quantity": 2,
+        "price": 3800000
+      }
+    ],
+    "totalAmount": 7600000,
+    "shipperId": "shipper-1",
+    "status": "completed",
+    "createdAt": "2025-12-04T05:41:47.904Z",
+    "updatedAt": "2025-12-04T06:02:43.224Z",
+    "completedAt": "2025-12-04T07:29:30.484Z"
+  },
+  {
+    "id": "order-7",
+    "orderNumber": "ORD-2026-007",
+    "customerId": "user-8",
+    "customerName": "Dang Van Hai",
+    "customerPhone": "+84904342220",
+    "pickupLocation": {
+      "address": "207 Dien Bien Phu, Go Vap, HCMC",
+      "lat": 10.747021,
+      "lng": 106.650383
+    },
+    "deliveryLocation": {
+      "address": "98 Nguyen Van Cu, Binh Tan, HCMC",
+      "lat": 10.796343,
+      "lng": 106.655472
+    },
+    "items": [
+      {
+        "name": "Apple Watch Series 9",
+        "quantity": 1,
+        "price": 12000000
+      }
+    ],
+    "totalAmount": 12000000,
+    "shipperId": null,
+    "status": "pending",
+    "createdAt": "2025-12-01T14:54:15.806Z",
+    "updatedAt": "2025-12-01T15:41:14.408Z"
+  },
+  {
+    "id": "order-82",
+    "orderNumber": "ORD-2026-082",
+    "customerId": "user-11",
+    "customerName": "Phan Van Phuc",
+    "customerPhone": "+84905014838",
+    "pickupLocation": {
+      "address": "926 Hai Ba Trung, Tan Phu, HCMC",
+      "lat": 10.811496,
+      "lng": 106.648377
+    },
+    "deliveryLocation": {
+      "address": "356 Cong Hoa, Binh Tan, HCMC",
+      "lat": 10.757649,
+      "lng": 106.621036
+    },
+    "items": [
+      {
+        "name": "iPhone 15 Pro Max",
+        "quantity": 2,
+        "price": 35000000
+      }
+    ],
+    "totalAmount": 70000000,
+    "shipperId": "shipper-1",
+    "status": "cancelled",
+    "createdAt": "2025-12-01T06:58:28.443Z",
+    "updatedAt": "2025-12-01T07:53:34.934Z"
+  },
+  {
+    "id": "order-87",
+    "orderNumber": "ORD-2026-087",
+    "customerId": "user-3",
+    "customerName": "Dang Van Hai",
+    "customerPhone": "+84901693572",
+    "pickupLocation": {
+      "address": "926 Le Van Viet, District 10, HCMC",
+      "lat": 10.730309,
+      "lng": 106.641982
+    },
+    "deliveryLocation": {
+      "address": "606 Pasteur, Binh Thanh, HCMC",
+      "lat": 10.771741,
+      "lng": 106.659474
+    },
+    "items": [
+      {
+        "name": "Samsung Galaxy S24",
+        "quantity": 2,
+        "price": 22000000
+      }
+    ],
+    "totalAmount": 44000000,
+    "shipperId": "shipper-2",
+    "status": "in_progress",
+    "createdAt": "2025-11-26T14:59:54.892Z",
+    "updatedAt": "2025-11-26T15:56:31.745Z"
+  },
+  {
+    "id": "order-86",
+    "orderNumber": "ORD-2026-086",
+    "customerId": "user-5",
+    "customerName": "Dang Van Hai",
+    "customerPhone": "+84909649027",
+    "pickupLocation": {
+      "address": "616 Pasteur, Tan Phu, HCMC",
+      "lat": 10.78786,
+      "lng": 106.704595
+    },
+    "deliveryLocation": {
+      "address": "653 Le Van Viet, Tan Phu, HCMC",
+      "lat": 10.802279,
+      "lng": 106.658876
+    },
+    "items": [
+      {
+        "name": "Sony WH-1000XM5",
+        "quantity": 2,
+        "price": 8500000
+      }
+    ],
+    "totalAmount": 17000000,
+    "shipperId": "shipper-2",
+    "status": "completed",
+    "createdAt": "2025-11-26T08:40:09.491Z",
+    "updatedAt": "2025-11-26T09:15:10.037Z",
+    "completedAt": "2025-11-26T09:05:05.963Z"
+  },
+  {
+    "id": "order-53",
+    "orderNumber": "ORD-2026-053",
+    "customerId": "user-7",
+    "customerName": "Le Van Cuong",
+    "customerPhone": "+84904927027",
+    "pickupLocation": {
+      "address": "951 Le Van Viet, Thu Duc, HCMC",
+      "lat": 10.719561,
+      "lng": 106.638534
+    },
+    "deliveryLocation": {
+      "address": "50 Ly Tu Trong, District 7, HCMC",
+      "lat": 10.781686,
+      "lng": 106.622857
+    },
+    "items": [
+      {
+        "name": "Coffee Maker Delonghi",
+        "quantity": 3,
+        "price": 7500000
+      }
+    ],
+    "totalAmount": 22500000,
+    "shipperId": "shipper-2",
+    "status": "in_progress",
+    "createdAt": "2025-11-25T22:41:26.779Z",
+    "updatedAt": "2025-11-25T22:49:31.909Z"
+  },
+  {
+    "id": "order-79",
+    "orderNumber": "ORD-2026-079",
+    "customerId": "user-3",
+    "customerName": "Dang Van Hai",
+    "customerPhone": "+84903324482",
+    "pickupLocation": {
+      "address": "173 Dien Bien Phu, District 10, HCMC",
+      "lat": 10.758408,
+      "lng": 106.669058
+    },
+    "deliveryLocation": {
+      "address": "516 Hoang Van Thu, District 6, HCMC",
+      "lat": 10.761136,
+      "lng": 106.684573
+    },
+    "items": [
+      {
+        "name": "iPhone 15 Pro Max",
+        "quantity": 3,
+        "price": 35000000
+      }
+    ],
+    "totalAmount": 105000000,
+    "shipperId": "shipper-2",
+    "status": "cancelled",
+    "createdAt": "2025-11-25T11:40:26.682Z",
+    "updatedAt": "2025-11-25T12:30:06.140Z"
+  },
+  {
+    "id": "order-12",
+    "orderNumber": "ORD-2026-012",
+    "customerId": "user-3",
+    "customerName": "Truong Van Minh",
+    "customerPhone": "+84900424333",
+    "pickupLocation": {
+      "address": "1 Ly Tu Trong, Tan Binh, HCMC",
+      "lat": 10.768194,
+      "lng": 106.632637
+    },
+    "deliveryLocation": {
+      "address": "117 Le Loi, Binh Tan, HCMC",
+      "lat": 10.800459,
+      "lng": 106.636314
+    },
+    "items": [
+      {
+        "name": "Nike Air Jordan",
+        "quantity": 1,
+        "price": 4500000
+      }
+    ],
+    "totalAmount": 4500000,
+    "shipperId": "shipper-2",
+    "status": "in_progress",
+    "createdAt": "2025-11-24T16:13:09.774Z",
+    "updatedAt": "2025-11-24T16:53:12.400Z"
+  },
+  {
+    "id": "order-9",
+    "orderNumber": "ORD-2026-009",
+    "customerId": "user-12",
+    "customerName": "Hoang Van Em",
+    "customerPhone": "+84900142076",
+    "pickupLocation": {
+      "address": "261 Pham Van Dong, Tan Binh, HCMC",
+      "lat": 10.763683,
+      "lng": 106.69563
+    },
+    "deliveryLocation": {
+      "address": "105 Le Van Viet, District 3, HCMC",
+      "lat": 10.793281,
+      "lng": 106.689159
+    },
+    "items": [
+      {
+        "name": "Canon EOS R6",
+        "quantity": 1,
+        "price": 42000000
+      }
+    ],
+    "totalAmount": 42000000,
+    "shipperId": "shipper-2",
+    "status": "cancelled",
+    "createdAt": "2025-11-24T13:01:45.516Z",
+    "updatedAt": "2025-11-24T13:17:23.413Z"
+  },
+  {
+    "id": "order-15",
+    "orderNumber": "ORD-2026-015",
+    "customerId": "user-11",
+    "customerName": "Duong Thi Lan",
+    "customerPhone": "+84901078525",
+    "pickupLocation": {
+      "address": "719 Hoang Van Thu, Binh Tan, HCMC",
+      "lat": 10.729023,
+      "lng": 106.666265
+    },
+    "deliveryLocation": {
+      "address": "30 Hai Ba Trung, District 6, HCMC",
+      "lat": 10.807524,
+      "lng": 106.694981
+    },
+    "items": [
+      {
+        "name": "Apple Watch Series 9",
+        "quantity": 2,
+        "price": 12000000
+      }
+    ],
+    "totalAmount": 24000000,
+    "shipperId": "shipper-1",
+    "status": "completed",
+    "createdAt": "2025-11-24T00:52:30.493Z",
+    "updatedAt": "2025-11-24T01:47:12.391Z",
+    "completedAt": "2025-11-24T01:26:35.433Z"
+  },
+  {
+    "id": "order-91",
+    "orderNumber": "ORD-2026-091",
+    "customerId": "user-10",
+    "customerName": "Dang Van Hai",
+    "customerPhone": "+84908696135",
+    "pickupLocation": {
+      "address": "969 Vo Thi Sau, District 2, HCMC",
+      "lat": 10.796529,
+      "lng": 106.619274
+    },
+    "deliveryLocation": {
+      "address": "334 Hai Ba Trung, District 6, HCMC",
+      "lat": 10.802877,
+      "lng": 106.614158
+    },
+    "items": [
+      {
+        "name": "Gucci Handbag",
+        "quantity": 2,
+        "price": 28000000
+      }
+    ],
+    "totalAmount": 56000000,
+    "shipperId": "shipper-1",
+    "status": "completed",
+    "createdAt": "2025-11-23T04:09:46.338Z",
+    "updatedAt": "2025-11-23T04:40:17.165Z",
+    "completedAt": "2025-11-23T04:35:30.173Z"
+  },
+  {
+    "id": "order-78",
+    "orderNumber": "ORD-2026-078",
+    "customerId": "user-4",
+    "customerName": "Dang Van Hai",
+    "customerPhone": "+84908418884",
+    "pickupLocation": {
+      "address": "133 Nguyen Thi Minh Khai, Tan Binh, HCMC",
+      "lat": 10.728333,
+      "lng": 106.664564
+    },
+    "deliveryLocation": {
+      "address": "598 Nguyen Hue, Go Vap, HCMC",
+      "lat": 10.756273,
+      "lng": 106.69998
+    },
+    "items": [
+      {
+        "name": "Laptop Dell XPS 13",
+        "quantity": 3,
+        "price": 25000000
+      }
+    ],
+    "totalAmount": 75000000,
+    "shipperId": "shipper-1",
+    "status": "completed",
+    "createdAt": "2025-11-22T16:25:24.310Z",
+    "updatedAt": "2025-11-22T16:25:51.979Z",
+    "completedAt": "2025-11-22T18:10:13.789Z"
+  },
+  {
+    "id": "order-30",
+    "orderNumber": "ORD-2026-030",
+    "customerId": "user-7",
+    "customerName": "Duong Thi Lan",
+    "customerPhone": "+84909376443",
+    "pickupLocation": {
+      "address": "142 Hoang Van Thu, District 6, HCMC",
+      "lat": 10.750582,
+      "lng": 106.626838
+    },
+    "deliveryLocation": {
+      "address": "322 Phan Van Tri, Go Vap, HCMC",
+      "lat": 10.805247,
+      "lng": 106.673059
+    },
+    "items": [
+      {
+        "name": "Nike Air Jordan",
+        "quantity": 1,
+        "price": 4500000
+      }
+    ],
+    "totalAmount": 4500000,
+    "shipperId": "shipper-2",
+    "status": "in_progress",
+    "createdAt": "2025-11-21T23:25:50.796Z",
+    "updatedAt": "2025-11-22T00:22:02.806Z"
+  },
+  {
+    "id": "order-39",
+    "orderNumber": "ORD-2026-039",
+    "customerId": "user-4",
+    "customerName": "Dang Van Hai",
+    "customerPhone": "+84908768558",
+    "pickupLocation": {
+      "address": "548 Vo Van Tan, Go Vap, HCMC",
+      "lat": 10.798226,
+      "lng": 106.611825
+    },
+    "deliveryLocation": {
+      "address": "750 Hoang Van Thu, District 5, HCMC",
+      "lat": 10.746624,
+      "lng": 106.70442
+    },
+    "items": [
+      {
+        "name": "Apple Watch Series 9",
+        "quantity": 1,
+        "price": 12000000
+      }
+    ],
+    "totalAmount": 12000000,
+    "shipperId": "shipper-2",
+    "status": "completed",
+    "createdAt": "2025-11-19T15:16:25.935Z",
+    "updatedAt": "2025-11-19T15:43:28.947Z",
+    "completedAt": "2025-11-19T17:09:26.142Z"
+  },
+  {
+    "id": "order-4",
+    "orderNumber": "ORD-2026-004",
+    "customerId": "user-5",
+    "customerName": "Tran Thi Binh",
+    "customerPhone": "+84907819937",
+    "pickupLocation": {
+      "address": "54 Nguyen Hue, District 4, HCMC",
+      "lat": 10.799158,
+      "lng": 106.657767
+    },
+    "deliveryLocation": {
+      "address": "282 Nguyen Van Cu, District 3, HCMC",
+      "lat": 10.716888,
+      "lng": 106.701943
+    },
+    "items": [
+      {
+        "name": "Samsung Galaxy S24",
+        "quantity": 3,
+        "price": 22000000
+      }
+    ],
+    "totalAmount": 66000000,
+    "shipperId": null,
+    "status": "pending",
+    "createdAt": "2025-11-19T04:23:37.985Z",
+    "updatedAt": "2025-11-19T04:33:00.835Z"
+  },
+  {
+    "id": "order-48",
+    "orderNumber": "ORD-2026-048",
+    "customerId": "user-9",
+    "customerName": "Hoang Van Em",
+    "customerPhone": "+84908653847",
+    "pickupLocation": {
+      "address": "18 Nguyen Thi Minh Khai, Tan Phu, HCMC",
+      "lat": 10.811769,
+      "lng": 106.619337
+    },
+    "deliveryLocation": {
+      "address": "555 Dien Bien Phu, Go Vap, HCMC",
+      "lat": 10.779564,
+      "lng": 106.704868
+    },
+    "items": [
+      {
+        "name": "MacBook Air M3",
+        "quantity": 1,
+        "price": 32000000
+      }
+    ],
+    "totalAmount": 32000000,
+    "shipperId": "shipper-2",
+    "status": "completed",
+    "createdAt": "2025-11-18T05:53:28.795Z",
+    "updatedAt": "2025-11-18T06:25:57.511Z",
+    "completedAt": "2025-11-18T07:40:04.422Z"
+  },
+  {
+    "id": "order-56",
+    "orderNumber": "ORD-2026-056",
+    "customerId": "user-3",
+    "customerName": "Mai Thi Thao",
+    "customerPhone": "+84900675741",
+    "pickupLocation": {
+      "address": "420 Nguyen Thi Minh Khai, Tan Binh, HCMC",
+      "lat": 10.7149,
+      "lng": 106.642657
+    },
+    "deliveryLocation": {
+      "address": "66 Nguyen Thi Minh Khai, Go Vap, HCMC",
+      "lat": 10.799027,
+      "lng": 106.691714
+    },
+    "items": [
+      {
+        "name": "Apple Watch Series 9",
+        "quantity": 3,
+        "price": 12000000
+      }
+    ],
+    "totalAmount": 36000000,
+    "shipperId": "shipper-2",
+    "status": "completed",
+    "createdAt": "2025-11-17T09:23:39.855Z",
+    "updatedAt": "2025-11-17T10:12:10.943Z",
+    "completedAt": "2025-11-17T10:58:23.864Z"
+  },
+  {
+    "id": "order-62",
+    "orderNumber": "ORD-2026-062",
+    "customerId": "user-3",
+    "customerName": "Ly Thi Nga",
+    "customerPhone": "+84901642009",
+    "pickupLocation": {
+      "address": "396 Tran Hung Dao, Tan Phu, HCMC",
+      "lat": 10.798578,
+      "lng": 106.68087
+    },
+    "deliveryLocation": {
+      "address": "466 Hai Ba Trung, Binh Tan, HCMC",
+      "lat": 10.754025,
+      "lng": 106.621059
+    },
+    "items": [
+      {
+        "name": "Louis Vuitton Wallet",
+        "quantity": 2,
+        "price": 12000000
+      }
+    ],
+    "totalAmount": 24000000,
+    "shipperId": "shipper-2",
+    "status": "cancelled",
+    "createdAt": "2025-11-16T15:16:42.670Z",
+    "updatedAt": "2025-11-16T16:09:29.718Z"
+  },
+  {
+    "id": "order-37",
+    "orderNumber": "ORD-2026-037",
+    "customerId": "user-3",
+    "customerName": "Nguyen Van An",
+    "customerPhone": "+84907540095",
+    "pickupLocation": {
+      "address": "354 Tran Hung Dao, District 2, HCMC",
+      "lat": 10.721379,
+      "lng": 106.694256
+    },
+    "deliveryLocation": {
+      "address": "445 Dien Bien Phu, District 7, HCMC",
+      "lat": 10.772905,
+      "lng": 106.704559
+    },
+    "items": [
+      {
+        "name": "Nike Air Jordan",
+        "quantity": 3,
+        "price": 4500000
+      }
+    ],
+    "totalAmount": 13500000,
+    "shipperId": "shipper-2",
+    "status": "in_progress",
+    "createdAt": "2025-11-14T21:22:41.438Z",
+    "updatedAt": "2025-11-14T22:13:14.720Z"
+  },
+  {
+    "id": "order-72",
+    "orderNumber": "ORD-2026-072",
+    "customerId": "user-5",
+    "customerName": "Vo Thi Giang",
+    "customerPhone": "+84908226984",
+    "pickupLocation": {
+      "address": "935 Tran Hung Dao, District 1, HCMC",
+      "lat": 10.788103,
+      "lng": 106.699001
+    },
+    "deliveryLocation": {
+      "address": "483 Nguyen Hue, Thu Duc, HCMC",
+      "lat": 10.759435,
+      "lng": 106.676025
+    },
+    "items": [
+      {
+        "name": "Adidas Ultraboost",
+        "quantity": 3,
+        "price": 3800000
+      }
+    ],
+    "totalAmount": 11400000,
+    "shipperId": "shipper-2",
+    "status": "cancelled",
+    "createdAt": "2025-11-13T16:48:01.816Z",
+    "updatedAt": "2025-11-13T17:13:46.276Z"
+  },
+  {
+    "id": "order-89",
+    "orderNumber": "ORD-2026-089",
+    "customerId": "user-5",
+    "customerName": "Hoang Van Em",
+    "customerPhone": "+84906570034",
+    "pickupLocation": {
+      "address": "326 Pham Van Dong, District 6, HCMC",
+      "lat": 10.812499,
+      "lng": 106.692621
+    },
+    "deliveryLocation": {
+      "address": "912 Ly Tu Trong, Thu Duc, HCMC",
+      "lat": 10.774969,
+      "lng": 106.693184
+    },
+    "items": [
+      {
+        "name": "Adidas Ultraboost",
+        "quantity": 3,
+        "price": 3800000
+      }
+    ],
+    "totalAmount": 11400000,
+    "shipperId": "shipper-1",
+    "status": "completed",
+    "createdAt": "2025-11-11T00:47:41.246Z",
+    "updatedAt": "2025-11-11T01:44:38.891Z",
+    "completedAt": "2025-11-11T01:57:00.716Z"
+  },
+  {
+    "id": "order-35",
+    "orderNumber": "ORD-2026-035",
+    "customerId": "user-3",
+    "customerName": "Hoang Van Em",
+    "customerPhone": "+84902138901",
+    "pickupLocation": {
+      "address": "641 Tran Hung Dao, District 3, HCMC",
+      "lat": 10.784748,
+      "lng": 106.66701
+    },
+    "deliveryLocation": {
+      "address": "344 Ly Tu Trong, District 6, HCMC",
+      "lat": 10.736267,
+      "lng": 106.685771
+    },
+    "items": [
+      {
+        "name": "Sony WH-1000XM5",
+        "quantity": 1,
+        "price": 8500000
+      }
+    ],
+    "totalAmount": 8500000,
+    "shipperId": "shipper-1",
+    "status": "completed",
+    "createdAt": "2025-11-09T17:50:03.656Z",
+    "updatedAt": "2025-11-09T18:44:07.579Z",
+    "completedAt": "2025-11-09T18:15:45.034Z"
+  },
+  {
+    "id": "order-61",
+    "orderNumber": "ORD-2026-061",
+    "customerId": "user-6",
+    "customerName": "Le Van Cuong",
+    "customerPhone": "+84907740993",
+    "pickupLocation": {
+      "address": "172 Nguyen Thi Minh Khai, District 7, HCMC",
+      "lat": 10.719092,
+      "lng": 106.699227
+    },
+    "deliveryLocation": {
+      "address": "787 Phan Van Tri, Binh Tan, HCMC",
+      "lat": 10.724947,
+      "lng": 106.70273
+    },
+    "items": [
+      {
+        "name": "Sony WH-1000XM5",
+        "quantity": 3,
+        "price": 8500000
+      }
+    ],
+    "totalAmount": 25500000,
+    "shipperId": "shipper-1",
+    "status": "completed",
+    "createdAt": "2025-11-09T07:11:40.389Z",
+    "updatedAt": "2025-11-09T07:12:25.435Z",
+    "completedAt": "2025-11-09T08:46:06.222Z"
+  },
+  {
+    "id": "order-100",
+    "orderNumber": "ORD-2026-100",
+    "customerId": "user-3",
+    "customerName": "Ly Thi Nga",
+    "customerPhone": "+84903601418",
+    "pickupLocation": {
+      "address": "694 Pham Van Dong, District 6, HCMC",
+      "lat": 10.811501,
+      "lng": 106.634983
+    },
+    "deliveryLocation": {
+      "address": "336 Nguyen Hue, Phu Nhuan, HCMC",
+      "lat": 10.80711,
+      "lng": 106.673822
+    },
+    "items": [
+      {
+        "name": "Gucci Handbag",
+        "quantity": 1,
+        "price": 28000000
+      }
+    ],
+    "totalAmount": 28000000,
+    "shipperId": "shipper-2",
+    "status": "cancelled",
+    "createdAt": "2025-11-09T06:34:37.841Z",
+    "updatedAt": "2025-11-09T06:38:48.758Z"
+  },
+  {
+    "id": "order-31",
+    "orderNumber": "ORD-2026-031",
+    "customerId": "user-5",
+    "customerName": "Tran Thi Binh",
+    "customerPhone": "+84903426442",
+    "pickupLocation": {
+      "address": "81 Phan Van Tri, District 5, HCMC",
+      "lat": 10.763787,
+      "lng": 106.631126
+    },
+    "deliveryLocation": {
+      "address": "409 Ly Tu Trong, Go Vap, HCMC",
+      "lat": 10.777318,
+      "lng": 106.669506
+    },
+    "items": [
+      {
+        "name": "Louis Vuitton Wallet",
+        "quantity": 2,
+        "price": 12000000
+      }
+    ],
+    "totalAmount": 24000000,
+    "shipperId": "shipper-2",
+    "status": "completed",
+    "createdAt": "2025-11-08T17:10:45.925Z",
+    "updatedAt": "2025-11-08T17:56:58.390Z",
+    "completedAt": "2025-11-08T18:56:06.467Z"
+  },
+  {
+    "id": "order-70",
+    "orderNumber": "ORD-2026-070",
+    "customerId": "user-5",
+    "customerName": "Hoang Van Em",
+    "customerPhone": "+84901535152",
+    "pickupLocation": {
+      "address": "376 Nguyen Van Cu, Go Vap, HCMC",
+      "lat": 10.738844,
+      "lng": 106.639536
+    },
+    "deliveryLocation": {
+      "address": "588 Dien Bien Phu, District 7, HCMC",
+      "lat": 10.719275,
+      "lng": 106.645975
+    },
+    "items": [
+      {
+        "name": "Adidas Ultraboost",
+        "quantity": 3,
+        "price": 3800000
+      }
+    ],
+    "totalAmount": 11400000,
+    "shipperId": "shipper-2",
+    "status": "completed",
+    "createdAt": "2025-11-08T07:28:41.990Z",
+    "updatedAt": "2025-11-08T07:38:00.439Z",
+    "completedAt": "2025-11-08T07:52:27.313Z"
+  },
+  {
+    "id": "order-59",
+    "orderNumber": "ORD-2026-059",
+    "customerId": "user-11",
+    "customerName": "Vo Thi Giang",
+    "customerPhone": "+84906233459",
+    "pickupLocation": {
+      "address": "755 Nguyen Hue, Thu Duc, HCMC",
+      "lat": 10.730649,
+      "lng": 106.638209
+    },
+    "deliveryLocation": {
+      "address": "918 Nguyen Van Cu, District 3, HCMC",
+      "lat": 10.789507,
+      "lng": 106.64015
+    },
+    "items": [
+      {
+        "name": "Adidas Ultraboost",
+        "quantity": 3,
+        "price": 3800000
+      }
+    ],
+    "totalAmount": 11400000,
+    "shipperId": null,
+    "status": "pending",
+    "createdAt": "2025-11-06T01:50:22.952Z",
+    "updatedAt": "2025-11-06T02:36:05.020Z"
+  },
+  {
+    "id": "order-28",
+    "orderNumber": "ORD-2026-028",
+    "customerId": "user-3",
+    "customerName": "Phan Van Phuc",
+    "customerPhone": "+84908098580",
+    "pickupLocation": {
+      "address": "529 Dien Bien Phu, District 1, HCMC",
+      "lat": 10.775529,
+      "lng": 106.660821
+    },
+    "deliveryLocation": {
+      "address": "231 Hai Ba Trung, District 7, HCMC",
+      "lat": 10.795655,
+      "lng": 106.666403
+    },
+    "items": [
+      {
+        "name": "Louis Vuitton Wallet",
+        "quantity": 3,
+        "price": 12000000
+      }
+    ],
+    "totalAmount": 36000000,
+    "shipperId": null,
+    "status": "pending",
+    "createdAt": "2025-11-05T23:59:57.882Z",
+    "updatedAt": "2025-11-06T00:38:32.119Z"
+  },
+  {
+    "id": "order-69",
+    "orderNumber": "ORD-2026-069",
+    "customerId": "user-4",
+    "customerName": "Tran Thi Binh",
+    "customerPhone": "+84904930866",
+    "pickupLocation": {
+      "address": "660 Vo Thi Sau, District 7, HCMC",
+      "lat": 10.790459,
+      "lng": 106.676452
+    },
+    "deliveryLocation": {
+      "address": "755 Quang Trung, Thu Duc, HCMC",
+      "lat": 10.808369,
+      "lng": 106.651435
+    },
+    "items": [
+      {
+        "name": "Samsung Galaxy S24",
+        "quantity": 1,
+        "price": 22000000
+      }
+    ],
+    "totalAmount": 22000000,
+    "shipperId": "shipper-2",
+    "status": "completed",
+    "createdAt": "2025-11-04T08:18:52.044Z",
+    "updatedAt": "2025-11-04T09:01:33.257Z",
+    "completedAt": "2025-11-04T08:46:15.739Z"
+  },
+  {
+    "id": "order-60",
+    "orderNumber": "ORD-2026-060",
+    "customerId": "user-12",
+    "customerName": "Mai Thi Thao",
+    "customerPhone": "+84904786925",
+    "pickupLocation": {
+      "address": "913 Phan Van Tri, District 2, HCMC",
+      "lat": 10.754522,
+      "lng": 106.672914
+    },
+    "deliveryLocation": {
+      "address": "910 Hoang Van Thu, District 10, HCMC",
+      "lat": 10.732218,
+      "lng": 106.639412
+    },
+    "items": [
+      {
+        "name": "Samsung Galaxy S24",
+        "quantity": 2,
+        "price": 22000000
+      }
+    ],
+    "totalAmount": 44000000,
+    "shipperId": "shipper-2",
+    "status": "in_progress",
+    "createdAt": "2025-11-01T23:39:44.317Z",
+    "updatedAt": "2025-11-01T23:42:33.533Z"
+  },
+  {
+    "id": "order-11",
+    "orderNumber": "ORD-2026-011",
+    "customerId": "user-4",
+    "customerName": "Dang Van Hai",
+    "customerPhone": "+84900989931",
+    "pickupLocation": {
+      "address": "511 Cong Hoa, Go Vap, HCMC",
+      "lat": 10.74608,
+      "lng": 106.636859
+    },
+    "deliveryLocation": {
+      "address": "208 Pham Van Dong, District 6, HCMC",
+      "lat": 10.806666,
+      "lng": 106.618285
+    },
+    "items": [
+      {
+        "name": "Coffee Maker Delonghi",
+        "quantity": 3,
+        "price": 7500000
+      }
+    ],
+    "totalAmount": 22500000,
+    "shipperId": null,
+    "status": "pending",
+    "createdAt": "2025-10-31T12:31:36.389Z",
+    "updatedAt": "2025-10-31T12:33:24.976Z"
+  },
+  {
+    "id": "order-65",
+    "orderNumber": "ORD-2026-065",
+    "customerId": "user-5",
+    "customerName": "Nguyen Van An",
+    "customerPhone": "+84904489693",
+    "pickupLocation": {
+      "address": "80 Vo Thi Sau, District 6, HCMC",
+      "lat": 10.792241,
+      "lng": 106.654881
+    },
+    "deliveryLocation": {
+      "address": "251 Le Van Viet, Tan Binh, HCMC",
+      "lat": 10.797261,
+      "lng": 106.655831
+    },
+    "items": [
+      {
+        "name": "Laptop Dell XPS 13",
+        "quantity": 2,
+        "price": 25000000
+      }
+    ],
+    "totalAmount": 50000000,
+    "shipperId": null,
+    "status": "pending",
+    "createdAt": "2025-10-31T03:04:53.155Z",
+    "updatedAt": "2025-10-31T03:15:41.810Z"
+  },
+  {
+    "id": "order-77",
+    "orderNumber": "ORD-2026-077",
+    "customerId": "user-5",
+    "customerName": "Bui Thi Hoa",
+    "customerPhone": "+84907028251",
+    "pickupLocation": {
+      "address": "750 Hoang Van Thu, District 7, HCMC",
+      "lat": 10.74256,
+      "lng": 106.639367
+    },
+    "deliveryLocation": {
+      "address": "550 Quang Trung, Thu Duc, HCMC",
+      "lat": 10.75564,
+      "lng": 106.669341
+    },
+    "items": [
+      {
+        "name": "Louis Vuitton Wallet",
+        "quantity": 3,
+        "price": 12000000
+      }
+    ],
+    "totalAmount": 36000000,
+    "shipperId": null,
+    "status": "pending",
+    "createdAt": "2025-10-30T01:40:43.961Z",
+    "updatedAt": "2025-10-30T02:24:06.826Z"
+  },
+  {
+    "id": "order-52",
+    "orderNumber": "ORD-2026-052",
+    "customerId": "user-6",
+    "customerName": "Tran Thi Binh",
+    "customerPhone": "+84906180411",
+    "pickupLocation": {
+      "address": "699 Vo Van Tan, Tan Binh, HCMC",
+      "lat": 10.770108,
+      "lng": 106.704603
+    },
+    "deliveryLocation": {
+      "address": "653 Pham Van Dong, Go Vap, HCMC",
+      "lat": 10.764378,
+      "lng": 106.682927
+    },
+    "items": [
+      {
+        "name": "Coffee Maker Delonghi",
+        "quantity": 3,
+        "price": 7500000
+      }
+    ],
+    "totalAmount": 22500000,
+    "shipperId": "shipper-2",
+    "status": "completed",
+    "createdAt": "2025-10-29T01:32:09.607Z",
+    "updatedAt": "2025-10-29T02:07:36.897Z",
+    "completedAt": "2025-10-29T03:12:42.532Z"
+  },
+  {
+    "id": "order-90",
+    "orderNumber": "ORD-2026-090",
+    "customerId": "user-6",
+    "customerName": "Duong Thi Lan",
+    "customerPhone": "+84907909982",
+    "pickupLocation": {
+      "address": "858 Cong Hoa, Thu Duc, HCMC",
+      "lat": 10.800863,
+      "lng": 106.658486
+    },
+    "deliveryLocation": {
+      "address": "159 Ly Tu Trong, District 2, HCMC",
+      "lat": 10.731309,
+      "lng": 106.640008
+    },
+    "items": [
+      {
+        "name": "Laptop Dell XPS 13",
+        "quantity": 2,
+        "price": 25000000
+      }
+    ],
+    "totalAmount": 50000000,
+    "shipperId": "shipper-1",
+    "status": "completed",
+    "createdAt": "2025-10-26T06:52:34.676Z",
+    "updatedAt": "2025-10-26T07:09:19.066Z",
+    "completedAt": "2025-10-26T07:30:21.083Z"
+  },
+  {
+    "id": "order-2",
+    "orderNumber": "ORD-2026-002",
+    "customerId": "user-9",
+    "customerName": "Ngo Van Khoa",
+    "customerPhone": "+84907289026",
+    "pickupLocation": {
+      "address": "605 Vo Van Tan, District 2, HCMC",
+      "lat": 10.736716,
+      "lng": 106.646973
+    },
+    "deliveryLocation": {
+      "address": "20 Phan Van Tri, District 1, HCMC",
+      "lat": 10.758093,
+      "lng": 106.6722
+    },
+    "items": [
+      {
+        "name": "Louis Vuitton Wallet",
+        "quantity": 2,
+        "price": 12000000
+      }
+    ],
+    "totalAmount": 24000000,
+    "shipperId": "shipper-2",
+    "status": "cancelled",
+    "createdAt": "2025-10-24T00:39:16.273Z",
+    "updatedAt": "2025-10-24T00:43:59.177Z"
+  },
+  {
+    "id": "order-51",
+    "orderNumber": "ORD-2026-051",
+    "customerId": "user-5",
+    "customerName": "Duong Thi Lan",
+    "customerPhone": "+84909535116",
+    "pickupLocation": {
+      "address": "375 Le Loi, Binh Tan, HCMC",
+      "lat": 10.810886,
+      "lng": 106.642097
+    },
+    "deliveryLocation": {
+      "address": "224 Pasteur, Phu Nhuan, HCMC",
+      "lat": 10.743696,
+      "lng": 106.669431
+    },
+    "items": [
+      {
+        "name": "Samsung Galaxy S24",
+        "quantity": 1,
+        "price": 22000000
+      }
+    ],
+    "totalAmount": 22000000,
+    "shipperId": "shipper-2",
+    "status": "completed",
+    "createdAt": "2025-10-22T10:57:36.836Z",
+    "updatedAt": "2025-10-22T11:29:52.426Z",
+    "completedAt": "2025-10-22T12:47:06.684Z"
+  },
+  {
+    "id": "order-97",
+    "orderNumber": "ORD-2026-097",
+    "customerId": "user-9",
+    "customerName": "Tran Thi Binh",
+    "customerPhone": "+84904751142",
+    "pickupLocation": {
+      "address": "318 Tran Hung Dao, Binh Tan, HCMC",
+      "lat": 10.759979,
+      "lng": 106.63605
+    },
+    "deliveryLocation": {
+      "address": "65 Xa Lo Ha Noi, Phu Nhuan, HCMC",
+      "lat": 10.716388,
+      "lng": 106.666778
+    },
+    "items": [
+      {
+        "name": "Nike Air Jordan",
+        "quantity": 3,
+        "price": 4500000
+      }
+    ],
+    "totalAmount": 13500000,
+    "shipperId": "shipper-2",
+    "status": "cancelled",
+    "createdAt": "2025-10-21T09:59:01.178Z",
+    "updatedAt": "2025-10-21T10:38:43.390Z"
+  },
+  {
+    "id": "order-55",
+    "orderNumber": "ORD-2026-055",
+    "customerId": "user-6",
+    "customerName": "Bui Thi Hoa",
+    "customerPhone": "+84900400995",
+    "pickupLocation": {
+      "address": "894 Quang Trung, Go Vap, HCMC",
+      "lat": 10.733447,
+      "lng": 106.660707
+    },
+    "deliveryLocation": {
+      "address": "881 Nguyen Thi Minh Khai, Tan Phu, HCMC",
+      "lat": 10.747456,
+      "lng": 106.649031
+    },
+    "items": [
+      {
+        "name": "Louis Vuitton Wallet",
+        "quantity": 2,
+        "price": 12000000
+      }
+    ],
+    "totalAmount": 24000000,
+    "shipperId": "shipper-1",
+    "status": "completed",
+    "createdAt": "2025-10-21T06:57:38.562Z",
+    "updatedAt": "2025-10-21T07:04:47.528Z",
+    "completedAt": "2025-10-21T07:26:57.259Z"
+  },
+  {
+    "id": "order-26",
+    "orderNumber": "ORD-2026-026",
+    "customerId": "user-3",
+    "customerName": "Le Van Cuong",
+    "customerPhone": "+84909309296",
+    "pickupLocation": {
+      "address": "333 Le Van Viet, District 6, HCMC",
+      "lat": 10.803701,
+      "lng": 106.615698
+    },
+    "deliveryLocation": {
+      "address": "13 Nguyen Thi Minh Khai, Go Vap, HCMC",
+      "lat": 10.732711,
+      "lng": 106.688543
+    },
+    "items": [
+      {
+        "name": "Laptop Dell XPS 13",
+        "quantity": 1,
+        "price": 25000000
+      }
+    ],
+    "totalAmount": 25000000,
+    "shipperId": "shipper-2",
+    "status": "completed",
+    "createdAt": "2025-10-21T02:49:17.752Z",
+    "updatedAt": "2025-10-21T03:21:59.391Z",
+    "completedAt": "2025-10-21T03:42:59.765Z"
+  },
+  {
+    "id": "order-95",
+    "orderNumber": "ORD-2026-095",
+    "customerId": "user-8",
+    "customerName": "Vo Thi Giang",
+    "customerPhone": "+84901883586",
+    "pickupLocation": {
+      "address": "452 Le Van Viet, District 10, HCMC",
+      "lat": 10.760722,
+      "lng": 106.692379
+    },
+    "deliveryLocation": {
+      "address": "405 Xa Lo Ha Noi, Phu Nhuan, HCMC",
+      "lat": 10.810283,
+      "lng": 106.69908
+    },
+    "items": [
+      {
+        "name": "Nike Air Jordan",
+        "quantity": 3,
+        "price": 4500000
+      }
+    ],
+    "totalAmount": 13500000,
+    "shipperId": null,
+    "status": "pending",
+    "createdAt": "2025-10-19T23:12:07.876Z",
+    "updatedAt": "2025-10-19T23:41:20.982Z"
+  },
+  {
+    "id": "order-38",
+    "orderNumber": "ORD-2026-038",
+    "customerId": "user-11",
+    "customerName": "Trinh Van Son",
+    "customerPhone": "+84901326596",
+    "pickupLocation": {
+      "address": "840 Quang Trung, Thu Duc, HCMC",
+      "lat": 10.763467,
+      "lng": 106.627015
+    },
+    "deliveryLocation": {
+      "address": "799 Nguyen Van Cu, Binh Thanh, HCMC",
+      "lat": 10.738502,
+      "lng": 106.648479
+    },
+    "items": [
+      {
+        "name": "AirPods Pro",
+        "quantity": 3,
+        "price": 6500000
+      }
+    ],
+    "totalAmount": 19500000,
+    "shipperId": "shipper-2",
+    "status": "cancelled",
+    "createdAt": "2025-10-18T10:14:38.607Z",
+    "updatedAt": "2025-10-18T10:15:50.894Z"
+  },
+  {
+    "id": "order-71",
+    "orderNumber": "ORD-2026-071",
+    "customerId": "user-12",
+    "customerName": "Ngo Van Khoa",
+    "customerPhone": "+84900525072",
+    "pickupLocation": {
+      "address": "267 Quang Trung, Phu Nhuan, HCMC",
+      "lat": 10.721863,
+      "lng": 106.618185
+    },
+    "deliveryLocation": {
+      "address": "468 Phan Van Tri, District 5, HCMC",
+      "lat": 10.80388,
+      "lng": 106.672779
+    },
+    "items": [
+      {
+        "name": "Laptop Dell XPS 13",
+        "quantity": 1,
+        "price": 25000000
+      }
+    ],
+    "totalAmount": 25000000,
+    "shipperId": "shipper-1",
+    "status": "cancelled",
+    "createdAt": "2025-10-18T01:28:32.290Z",
+    "updatedAt": "2025-10-18T01:38:59.627Z"
+  },
+  {
+    "id": "order-16",
+    "orderNumber": "ORD-2026-016",
+    "customerId": "user-9",
+    "customerName": "Trinh Van Son",
+    "customerPhone": "+84901914233",
+    "pickupLocation": {
+      "address": "476 Pasteur, Thu Duc, HCMC",
+      "lat": 10.777028,
+      "lng": 106.618301
+    },
+    "deliveryLocation": {
+      "address": "942 Le Loi, Go Vap, HCMC",
+      "lat": 10.754666,
+      "lng": 106.662878
+    },
+    "items": [
+      {
+        "name": "Apple Watch Series 9",
+        "quantity": 3,
+        "price": 12000000
+      }
+    ],
+    "totalAmount": 36000000,
+    "shipperId": null,
+    "status": "pending",
+    "createdAt": "2025-10-17T15:50:37.572Z",
+    "updatedAt": "2025-10-17T16:33:35.254Z"
+  },
+  {
+    "id": "order-75",
+    "orderNumber": "ORD-2026-075",
+    "customerId": "user-9",
+    "customerName": "Do Thi Quynh",
+    "customerPhone": "+84901899051",
+    "pickupLocation": {
+      "address": "572 Pasteur, District 5, HCMC",
+      "lat": 10.780368,
+      "lng": 106.637304
+    },
+    "deliveryLocation": {
+      "address": "577 Pham Van Dong, Binh Tan, HCMC",
+      "lat": 10.794979,
+      "lng": 106.610679
+    },
+    "items": [
+      {
+        "name": "Nike Air Jordan",
+        "quantity": 1,
+        "price": 4500000
+      }
+    ],
+    "totalAmount": 4500000,
+    "shipperId": "shipper-1",
+    "status": "completed",
+    "createdAt": "2025-10-16T17:08:28.954Z",
+    "updatedAt": "2025-10-16T17:29:35.141Z",
+    "completedAt": "2025-10-16T18:33:23.720Z"
+  },
+  {
+    "id": "order-49",
+    "orderNumber": "ORD-2026-049",
+    "customerId": "user-8",
+    "customerName": "Ngo Van Khoa",
+    "customerPhone": "+84906029899",
+    "pickupLocation": {
+      "address": "768 Pham Van Dong, Thu Duc, HCMC",
+      "lat": 10.713749,
+      "lng": 106.709019
+    },
+    "deliveryLocation": {
+      "address": "431 Le Van Viet, Go Vap, HCMC",
+      "lat": 10.78572,
+      "lng": 106.633962
+    },
+    "items": [
+      {
+        "name": "Canon EOS R6",
+        "quantity": 3,
+        "price": 42000000
+      }
+    ],
+    "totalAmount": 126000000,
+    "shipperId": "shipper-2",
+    "status": "cancelled",
+    "createdAt": "2025-10-16T04:10:12.734Z",
+    "updatedAt": "2025-10-16T04:28:46.187Z"
+  },
+  {
+    "id": "order-45",
+    "orderNumber": "ORD-2026-045",
+    "customerId": "user-12",
+    "customerName": "Do Thi Quynh",
+    "customerPhone": "+84904810109",
+    "pickupLocation": {
+      "address": "744 Pasteur, Thu Duc, HCMC",
+      "lat": 10.801215,
+      "lng": 106.658849
+    },
+    "deliveryLocation": {
+      "address": "69 Quang Trung, Tan Phu, HCMC",
+      "lat": 10.757309,
+      "lng": 106.695869
+    },
+    "items": [
+      {
+        "name": "MacBook Air M3",
+        "quantity": 1,
+        "price": 32000000
+      }
+    ],
+    "totalAmount": 32000000,
+    "shipperId": "shipper-2",
+    "status": "completed",
+    "createdAt": "2025-10-15T21:37:56.223Z",
+    "updatedAt": "2025-10-15T22:01:36.560Z",
+    "completedAt": "2025-10-15T22:24:20.784Z"
+  },
+  {
+    "id": "order-21",
+    "orderNumber": "ORD-2026-021",
+    "customerId": "user-8",
+    "customerName": "Bui Thi Hoa",
+    "customerPhone": "+84900980957",
+    "pickupLocation": {
+      "address": "95 Nguyen Thi Minh Khai, Thu Duc, HCMC",
+      "lat": 10.741836,
+      "lng": 106.627033
+    },
+    "deliveryLocation": {
+      "address": "92 Le Loi, District 7, HCMC",
+      "lat": 10.790738,
+      "lng": 106.624257
+    },
+    "items": [
+      {
+        "name": "Rolex Submariner",
+        "quantity": 1,
+        "price": 250000000
+      }
+    ],
+    "totalAmount": 250000000,
+    "shipperId": "shipper-2",
+    "status": "in_progress",
+    "createdAt": "2025-10-15T03:46:14.356Z",
+    "updatedAt": "2025-10-15T04:24:05.486Z"
+  },
+  {
+    "id": "order-1",
+    "orderNumber": "ORD-2026-001",
+    "customerId": "user-4",
+    "customerName": "Do Thi Quynh",
+    "customerPhone": "+84905188377",
+    "pickupLocation": {
+      "address": "293 Hoang Van Thu, Go Vap, HCMC",
+      "lat": 10.740003,
+      "lng": 106.679431
+    },
+    "deliveryLocation": {
+      "address": "942 Ly Tu Trong, District 10, HCMC",
+      "lat": 10.805539,
+      "lng": 106.685307
+    },
+    "items": [
+      {
+        "name": "Canon EOS R6",
+        "quantity": 1,
+        "price": 42000000
+      }
+    ],
+    "totalAmount": 42000000,
+    "shipperId": null,
+    "status": "pending",
+    "createdAt": "2025-10-15T00:19:52.188Z",
+    "updatedAt": "2025-10-15T00:53:01.854Z"
+  },
+  {
+    "id": "order-94",
+    "orderNumber": "ORD-2026-094",
+    "customerId": "user-8",
+    "customerName": "Mai Thi Thao",
+    "customerPhone": "+84901013558",
+    "pickupLocation": {
+      "address": "19 Quang Trung, District 6, HCMC",
+      "lat": 10.788597,
+      "lng": 106.618815
+    },
+    "deliveryLocation": {
+      "address": "838 Xa Lo Ha Noi, District 3, HCMC",
+      "lat": 10.755551,
+      "lng": 106.657162
+    },
+    "items": [
+      {
+        "name": "Rolex Submariner",
+        "quantity": 2,
+        "price": 250000000
+      }
+    ],
+    "totalAmount": 500000000,
+    "shipperId": "shipper-1",
+    "status": "cancelled",
+    "createdAt": "2025-10-14T17:53:36.561Z",
+    "updatedAt": "2025-10-14T18:02:04.192Z"
+  },
+  {
+    "id": "order-96",
+    "orderNumber": "ORD-2026-096",
+    "customerId": "user-11",
+    "customerName": "Hoang Van Em",
+    "customerPhone": "+84904674293",
+    "pickupLocation": {
+      "address": "803 Pasteur, Binh Thanh, HCMC",
+      "lat": 10.734541,
+      "lng": 106.661676
+    },
+    "deliveryLocation": {
+      "address": "723 Pham Van Dong, District 7, HCMC",
+      "lat": 10.714073,
+      "lng": 106.694251
+    },
+    "items": [
+      {
+        "name": "Canon EOS R6",
+        "quantity": 1,
+        "price": 42000000
+      }
+    ],
+    "totalAmount": 42000000,
+    "shipperId": "shipper-1",
+    "status": "cancelled",
+    "createdAt": "2025-10-14T09:50:17.402Z",
+    "updatedAt": "2025-10-14T10:31:03.780Z"
+  }
+]

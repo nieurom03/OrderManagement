@@ -1,0 +1,34 @@
+[
+  {
+    "id": "shipper-1",
+    "userId": "user-2",
+    "fullName": "Shipper One",
+    "phone": "+84901234567",
+    "vehicle": "Motorcycle",
+    "licensePlate": "29A-12345",
+    "status": "inactive",
+    "currentLocation": {
+      "lat": 10.762622,
+      "lng": 106.660172
+    },
+    "rating": 4.5,
+    "totalDeliveries": 150,
+    "createdAt": "2026-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "shipper-2",
+    "userId": "user-4",
+    "fullName": "Shipper Two",
+    "phone": "+84901234568",
+    "vehicle": "Car",
+    "licensePlate": "29B-67890",
+    "status": "active",
+    "currentLocation": {
+      "lat": 10.772622,
+      "lng": 106.670172
+    },
+    "rating": 4.8,
+    "totalDeliveries": 200,
+    "createdAt": "2026-01-01T00:00:00.000Z"
+  }
+]

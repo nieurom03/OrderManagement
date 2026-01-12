@@ -1,0 +1,123 @@
+.routes-page {
+  max-width: 1400px;
+  margin: 0 auto;
+  height: calc(100vh - 112px);
+  display: flex;
+  flex-direction: column;
+}
+
+.routes-container {
+  flex: 1;
+  display: grid;
+  grid-template-columns: 400px 1fr;
+  gap: 20px;
+  overflow: hidden;
+}
+
+.routes-list {
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.route-item {
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.route-item:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+}
+
+.route-item.selected {
+  border-color: var(--accent-primary);
+  box-shadow: 0 0 0 2px var(--accent-primary);
+}
+
+.route-item-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.route-item-header .material-icons {
+  color: var(--accent-primary);
+}
+
+.route-item-header > div {
+  flex: 1;
+}
+
+.route-shipper {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.route-order {
+  font-size: 12px;
+  color: var(--text-tertiary);
+  margin-top: 2px;
+}
+
+.route-item-details {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.route-detail {
+  display: flex;
+  gap: 8px;
+  padding: 8px;
+  background-color: var(--bg-secondary);
+  border-radius: 6px;
+}
+
+.route-detail .material-icons {
+  color: var(--text-tertiary);
+  font-size: 18px;
+}
+
+.route-stats {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+  color: var(--text-secondary);
+  margin-top: 8px;
+}
+
+.routes-map {
+  background-color: var(--bg-primary);
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+}
+
+.map-placeholder {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  color: var(--text-tertiary);
+}
+
+.map-placeholder .material-icons {
+  font-size: 64px;
+}
+
+.map-placeholder p {
+  font-size: 16px;
+}
+
+/* Leaflet marker icon fix */
+.leaflet-default-icon-path {
+  background-image: url('https://unpkg.com/leaflet@1.9.4/dist/images/marker-icon.png');
+}
+
