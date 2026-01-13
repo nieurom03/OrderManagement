@@ -6,7 +6,16 @@
     "email": "admin@example.com",
     "fullName": "Admin User",
     "role": "admin",
-    "permissions": ["view_users", "edit_users", "view_orders", "edit_orders", "view_shippers", "edit_shippers", "view_routes", "edit_routes"],
+    "permissions": [
+      "view_users",
+      "edit_users",
+      "view_orders",
+      "edit_orders",
+      "view_shippers",
+      "edit_shippers",
+      "view_routes",
+      "edit_routes"
+    ],
     "createdAt": "2026-01-01T00:00:00.000Z",
     "status": "active"
   },
@@ -17,7 +26,11 @@
     "email": "shipper1@example.com",
     "fullName": "Shipper One",
     "role": "shipper",
-    "permissions": ["view_orders", "edit_orders", "view_routes"],
+    "permissions": [
+      "view_orders",
+      "edit_orders",
+      "view_routes"
+    ],
     "createdAt": "2026-01-01T00:00:00.000Z",
     "status": "active"
   },
@@ -28,9 +41,28 @@
     "email": "customer1@example.com",
     "fullName": "Customer One",
     "role": "customer",
-    "permissions": ["view_orders"],
+    "permissions": [
+      "view_orders"
+    ],
     "createdAt": "2026-01-01T00:00:00.000Z",
+    "status": "active"
+  },
+  {
+    "id": "user-1768203702853",
+    "username": "abc1",
+    "password": "$2a$10$aVeSimVHXx/HHtf1DsWsZeJNmNQ2fJMp/QPIoD6Zyzoq/LuP0/ivm",
+    "email": "abc@gmail.com",
+    "fullName": "ABC",
+    "role": "customer",
+    "permissions": [
+      "view_shippers",
+      "edit_orders",
+      "view_orders",
+      "edit_shippers",
+      "view_routes",
+      "edit_routes"
+    ],
+    "createdAt": "2026-01-12T07:41:42.853Z",
     "status": "active"
   }
 ]
-

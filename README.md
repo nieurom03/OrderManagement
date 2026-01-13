@@ -4,20 +4,31 @@ A comprehensive delivery management web application with features for managing o
 
 ## Features
 
+### Web Application (Admin/Management)
 - ✅ **Authentication & Authorization**: Login system with role-based permissions
 - ✅ **Dashboard**: Overview with statistics and recent orders
 - ✅ **Order Management**: Create, update, and track orders
 - ✅ **Shipper Management**: Manage delivery personnel with real-time location tracking
 - ✅ **Route Management**: View delivery routes on interactive maps
 - ✅ **User Management**: Admin panel for managing users and permissions
+- ✅ **Product Management**: Manage products with stock and status
 - ✅ **💬 Chat System**: Real-time messaging between team members with unread notifications
 - ✅ **Dark Mode**: MS Teams-inspired theme with dark/light mode toggle
 - ✅ **Multi-language**: Support for English and Vietnamese
 - ✅ **Responsive Design**: Works on desktop, tablet, and mobile devices
 
+### Mobile Application (Shipper App)
+- ✅ **📱 React Native App**: Native mobile app for delivery drivers
+- ✅ **Shipper Authentication**: Secure login for shippers only
+- ✅ **Order Management**: View, accept, and complete delivery orders
+- ✅ **Map Integration**: Interactive maps with pickup/delivery routes
+- ✅ **Real-time Updates**: Live order status and statistics
+- ✅ **Offline Storage**: Token persistence with AsyncStorage
+- ✅ **MS Teams Design**: Consistent design language across platforms
+
 ## Technology Stack
 
-### Frontend
+### Web Frontend
 - **React 18** - UI library
 - **Redux** - State management
 - **Redux Saga** - Side effects management
@@ -27,47 +38,70 @@ A comprehensive delivery management web application with features for managing o
 - **Axios** - HTTP client
 - **Vite** - Build tool
 
+### Mobile App (React Native)
+- **React Native** - Native mobile framework
+- **Expo** - Development platform
+- **Redux Toolkit** - Modern Redux
+- **Redux Saga** - Side effects management
+- **React Navigation** - Native navigation
+- **React Native Maps** - Map integration
+- **AsyncStorage** - Local storage
+- **Axios** - HTTP client
+
 ### Backend
 - **Node.js** - Runtime environment
 - **Express** - Web framework
 - **JWT** - Authentication
 - **bcryptjs** - Password hashing
 - **JSON files** - Data storage
+- **Dual API**: Separate endpoints for web (`/api/*`) and mobile (`/api/mobile/*`)
 
 ## Project Structure
 
 ```
 OrderManagement/
 ├── backend/
-│   ├── controllers/       # API controllers
-│   ├── routes/           # API routes
-│   ├── middleware/       # Auth middleware
-│   ├── data/            # JSON database files
+│   ├── controllers/         # API controllers
+│   │   ├── mobile/         # Mobile-specific controllers
+│   │   │   ├── authController.js
+│   │   │   └── orderController.js
+│   │   └── ...            # Web controllers
+│   ├── routes/             # API routes
+│   │   ├── mobile/         # Mobile-specific routes
+│   │   └── ...            # Web routes
+│   ├── middleware/         # Auth middleware
+│   ├── data/              # JSON database files
 │   │   ├── users.json
 │   │   ├── orders.json
 │   │   ├── shippers.json
 │   │   ├── routes.json
 │   │   ├── messages.json
+│   │   ├── products.json
 │   │   ├── menu.json
 │   │   └── permissions.json
-│   ├── server.js        # Entry point
+│   ├── server.js          # Entry point
 │   └── package.json
-├── frontend/
+├── frontend/              # Web application
 │   ├── src/
-│   │   ├── components/  # React components
-│   │   ├── redux/       # Redux setup
-│   │   │   ├── actions/
-│   │   │   ├── reducers/
-│   │   │   ├── sagas/
-│   │   │   ├── selectors/
-│   │   │   └── store.js
-│   │   ├── services/    # API services
-│   │   ├── styles/      # CSS files
-│   │   ├── i18n/        # Translations
+│   │   ├── components/    # React components
+│   │   ├── redux/         # Redux setup
+│   │   ├── services/      # API services
+│   │   ├── styles/        # CSS files
+│   │   ├── i18n/          # Translations
 │   │   ├── App.jsx
 │   │   └── main.jsx
-│   ├── index.html
 │   ├── vite.config.js
+│   └── package.json
+├── mobile/                # Mobile application (React Native)
+│   ├── src/
+│   │   ├── screens/       # Mobile screens
+│   │   ├── navigation/    # Navigation setup
+│   │   ├── redux/         # Redux Toolkit + Saga
+│   │   ├── services/      # API services
+│   │   ├── theme/         # Colors & styling
+│   │   └── config/        # Configuration
+│   ├── App.js
+│   ├── app.json
 │   └── package.json
 └── README.md
 ```
@@ -135,11 +169,17 @@ The frontend will run on `http://localhost:3000`
 
 ## Default Credentials
 
+### Web Application
 | Role | Username | Password |
 |------|----------|----------|
 | Admin | admin | password123 |
 | Shipper | shipper1 | password123 |
 | Customer | customer1 | password123 |
+
+### Mobile Application (Shipper only)
+| Role | Username | Password |
+|------|----------|----------|
+| Shipper | shipper1 | password123 |
 
 ## Features Guide
 
@@ -186,10 +226,55 @@ The frontend will run on `http://localhost:3000`
 - Auto-refresh every 3 seconds
 - Message read/unread status tracking
 
-### 8. Settings
+### 8. Products Management
+- Add products with code, stock quantity, and status
+- Filter by status (Active, Low Stock, Out of Stock, Discontinued)
+- Search by product name or code
+- Edit and manage product inventory
+
+### 9. Settings
 - Toggle between light and dark mode
 - Change language (English/Vietnamese)
 - View profile information
+
+## 📱 Mobile App (Shipper App)
+
+### Quick Start
+See [Mobile App Quick Start Guide](MOBILE_QUICKSTART.md) for detailed setup instructions.
+
+### Features
+1. **Login**: Shipper authentication
+2. **Dashboard**: Order statistics and quick actions
+3. **Orders List**: Filter (All/Pending/Active/Completed)
+4. **Order Details**: 
+   - Complete order information
+   - Interactive map with route
+   - Accept pending orders
+   - Complete in-progress orders
+5. **Profile**: View shipper information and logout
+
+### Technology
+- React Native with Expo
+- Redux Toolkit + Redux Saga
+- React Navigation
+- React Native Maps
+- AsyncStorage for token persistence
+
+### API Endpoints (Mobile-specific)
+```
+POST /api/mobile/auth/login              - Shipper login
+GET  /api/mobile/auth/profile            - Get profile
+PUT  /api/mobile/auth/profile            - Update profile
+POST /api/mobile/auth/change-password    - Change password
+
+GET  /api/mobile/orders                  - Get shipper's orders
+GET  /api/mobile/orders/:id              - Get order detail
+POST /api/mobile/orders/:id/accept       - Accept order
+POST /api/mobile/orders/:id/complete     - Complete order
+PUT  /api/mobile/orders/:id/status       - Update status
+```
+
+For detailed mobile documentation, see [MOBILE_APP.md](MOBILE_APP.md)
 
 ## API Endpoints
 
@@ -251,6 +336,29 @@ GET    /api/chat/conversation/:userId  - Get conversation with user
 POST   /api/chat/send                  - Send message
 POST   /api/chat/mark-read             - Mark messages as read
 GET    /api/chat/unread-count          - Get unread count
+```
+
+### Products
+```
+GET    /api/products          - Get all products
+GET    /api/products/:id      - Get product by ID
+POST   /api/products          - Create product
+PUT    /api/products/:id      - Update product
+DELETE /api/products/:id      - Delete product
+```
+
+### Mobile API (Shipper App)
+```
+POST /api/mobile/auth/login              - Mobile login (shipper only)
+GET  /api/mobile/auth/profile            - Get shipper profile
+PUT  /api/mobile/auth/profile            - Update profile
+POST /api/mobile/auth/change-password    - Change password
+
+GET  /api/mobile/orders                  - Get shipper's orders
+GET  /api/mobile/orders/:id              - Get order detail
+POST /api/mobile/orders/:id/accept       - Accept order
+POST /api/mobile/orders/:id/complete     - Complete order
+PUT  /api/mobile/orders/:id/status       - Update order status
 ```
 
 ## Permissions System
@@ -351,11 +459,20 @@ This project is for educational purposes.
 
 ## Documentation
 
+### General
 - 📖 [Main README](README.md) - This file
-- 💬 [Chat Feature Guide](CHAT_FEATURE.md) - Detailed chat functionality documentation
-- 🎨 [MS Teams Style Guide](MS_TEAMS_STYLE.md) - UI/UX styling reference
 - 🚀 [Quick Start](START.md) - Quick start guide
 - 🔧 [Setup Script](setup.sh) - Automated setup
+
+### Web Application
+- 💬 [Chat Feature Guide](CHAT_FEATURE.md) - Detailed chat functionality documentation
+- 📦 [Products Module](PRODUCTS_MODULE.md) - Product management documentation
+- 🎨 [MS Teams Style Guide](MS_TEAMS_STYLE.md) - UI/UX styling reference
+
+### Mobile Application
+- 📱 [Mobile App Overview](MOBILE_APP.md) - Complete mobile implementation guide
+- 🚀 [Mobile Quick Start](MOBILE_QUICKSTART.md) - Mobile setup guide
+- 📂 [Mobile README](mobile/README.md) - Mobile app documentation
 
 ## Support
 

@@ -96,7 +96,8 @@
     "shipper": "Shipper",
     "customer": "Customer",
     "active": "Active",
-    "inactive": "Inactive"
+    "inactive": "Inactive",
+    "password": "Password"
   },
   "products": {
     "title": "Products",

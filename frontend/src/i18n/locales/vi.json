@@ -96,7 +96,8 @@
     "shipper": "Người Giao Hàng",
     "customer": "Khách Hàng",
     "active": "Hoạt Động",
-    "inactive": "Không Hoạt Động"
+    "inactive": "Không Hoạt Động",
+    "password": "Mật Khẩu"
   },
   "products": {
     "title": "Quản Lý Sản Phẩm",
