@@ -1,0 +1,232 @@
+/* MS Teams Pagination */
+.pagination-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 16px;
+  background-color: var(--bg-card);
+  border-top: 1px solid var(--border-color);
+  gap: 16px;
+}
+
+.pagination-info {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex: 1;
+}
+
+.pagination-text {
+  font-size: 14px;
+  color: var(--text-secondary);
+  white-space: nowrap;
+}
+
+.pagination-per-page {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.pagination-label {
+  font-size: 14px;
+  color: var(--text-secondary);
+  white-space: nowrap;
+}
+
+.pagination-select {
+  padding: 4px 8px;
+  font-size: 14px;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-medium);
+  background-color: var(--bg-input);
+  color: var(--text-primary);
+  cursor: pointer;
+  transition: all 0.1s ease-in;
+}
+
+.pagination-select:hover {
+  border-color: var(--accent-primary);
+}
+
+.pagination-select:focus {
+  outline: none;
+  border-color: var(--accent-primary);
+  box-shadow: 0 0 0 1px var(--accent-primary);
+}
+
+.pagination-controls {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.pagination-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 32px;
+  height: 32px;
+  padding: 0 4px;
+  background-color: transparent;
+  border: none;
+  border-radius: var(--radius-medium);
+  color: var(--text-secondary);
+  font-size: 14px;
+  font-weight: 400;
+  cursor: pointer;
+  transition: all 0.1s ease-in;
+}
+
+.pagination-btn .material-icons {
+  font-size: 20px;
+}
+
+.pagination-btn:hover:not(:disabled) {
+  background-color: var(--bg-hover);
+  color: var(--text-primary);
+}
+
+.pagination-btn:active:not(:disabled) {
+  background-color: var(--bg-active);
+  transform: scale(0.95);
+}
+
+.pagination-btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.pagination-number {
+  min-width: 32px;
+  font-weight: 600;
+}
+
+.pagination-number.active {
+  background-color: var(--accent-primary);
+  color: var(--text-inverse);
+}
+
+.pagination-number.active:hover {
+  background-color: var(--accent-primary-hover);
+}
+
+.pagination-ellipsis {
+  padding: 0 4px;
+  color: var(--text-tertiary);
+  font-size: 14px;
+  user-select: none;
+}
+
+/* Responsive Breakpoints */
+
+/* Tablet (768px - 1024px) */
+@media (max-width: 1024px) {
+  .pagination-container {
+    padding: 10px 12px;
+    gap: 12px;
+  }
+
+  .pagination-info {
+    gap: 12px;
+  }
+
+  .pagination-text,
+  .pagination-label {
+    font-size: 13px;
+  }
+}
+
+/* Mobile (< 768px) */
+@media (max-width: 768px) {
+  .pagination-container {
+    flex-direction: column-reverse;
+    align-items: stretch;
+    padding: 12px;
+    gap: 12px;
+  }
+
+  .pagination-info {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 8px;
+  }
+
+  .pagination-text {
+    text-align: center;
+    font-size: 12px;
+  }
+
+  .pagination-per-page {
+    justify-content: center;
+  }
+
+  .pagination-label {
+    font-size: 12px;
+  }
+
+  .pagination-select {
+    padding: 6px 10px;
+    font-size: 14px;
+  }
+
+  .pagination-controls {
+    justify-content: center;
+    gap: 2px;
+  }
+
+  .pagination-btn {
+    min-width: 36px;
+    height: 36px;
+  }
+
+  .pagination-btn .material-icons {
+    font-size: 22px;
+  }
+
+  /* Hide page numbers on small mobile, keep only prev/next */
+  .pagination-number {
+    display: none;
+  }
+
+  .pagination-ellipsis {
+    display: none;
+  }
+
+  /* Show current page indicator */
+  .pagination-controls::before {
+    content: 'Page ' attr(data-current) ' of ' attr(data-total);
+    position: absolute;
+    top: -20px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 12px;
+    color: var(--text-secondary);
+    white-space: nowrap;
+  }
+}
+
+/* Small Mobile (< 480px) */
+@media (max-width: 480px) {
+  .pagination-container {
+    padding: 10px;
+  }
+
+  .pagination-btn {
+    min-width: 32px;
+    height: 32px;
+  }
+
+  .pagination-btn .material-icons {
+    font-size: 20px;
+  }
+
+  .pagination-text,
+  .pagination-label {
+    font-size: 11px;
+  }
+
+  .pagination-select {
+    font-size: 13px;
+  }
+}

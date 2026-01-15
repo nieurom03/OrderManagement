@@ -146,3 +146,75 @@
   color: var(--error);
 }
 
+/* Responsive Breakpoints */
+
+/* Tablet (768px - 1024px) */
+@media (max-width: 1024px) {
+  .header {
+    padding: 0 12px;
+  }
+
+  .header-user-name {
+    font-size: 13px;
+  }
+
+  .header-user-role {
+    font-size: 11px;
+  }
+}
+
+/* Mobile (< 768px) */
+@media (max-width: 768px) {
+  .header {
+    padding: 0 8px;
+    gap: 4px;
+  }
+
+  .header-right {
+    gap: 2px;
+  }
+
+  .header-user {
+    display: none; /* Hide user info on mobile */
+  }
+
+  .header-icon-btn,
+  .header-logout-btn,
+  .header-menu-btn {
+    width: 36px;
+    height: 36px;
+  }
+
+  .header-icon-btn .material-icons,
+  .header-logout-btn .material-icons,
+  .header-menu-btn .material-icons {
+    font-size: 22px;
+  }
+}
+
+/* Small Mobile (< 480px) */
+@media (max-width: 480px) {
+  .header {
+    padding: 0 4px;
+  }
+
+  .header-icon-btn,
+  .header-logout-btn,
+  .header-menu-btn {
+    width: 32px;
+    height: 32px;
+  }
+
+  .header-icon-btn .material-icons,
+  .header-logout-btn .material-icons,
+  .header-menu-btn .material-icons {
+    font-size: 20px;
+  }
+
+  .chat-badge {
+    font-size: 9px;
+    min-width: 14px;
+    height: 14px;
+    padding: 1px 4px;
+  }
+}

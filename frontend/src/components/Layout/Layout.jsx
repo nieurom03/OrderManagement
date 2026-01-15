@@ -1,4 +1,4 @@
-import React, { useEffect } from 'react';
+import React, { useEffect, useState } from 'react';
 import { Outlet } from 'react-router-dom';
 import { useDispatch } from 'react-redux';
 import Sidebar from './Sidebar';
@@ -8,16 +8,35 @@ import './Layout.css';
 
 const Layout = () => {
   const dispatch = useDispatch();
+  const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
 
   useEffect(() => {
     dispatch(fetchMenuAction());
   }, [dispatch]);
 
+  const toggleMobileMenu = () => {
+    setMobileMenuOpen(!mobileMenuOpen);
+  };
+
+  const closeMobileMenu = () => {
+    setMobileMenuOpen(false);
+  };
+
   return (
     <div className="layout">
-      <Sidebar />
+      {/* Sidebar Overlay for Mobile */}
+      <div 
+        className={`sidebar-overlay ${mobileMenuOpen ? 'active' : ''}`}
+        onClick={closeMobileMenu}
+      />
+      
+      <Sidebar 
+        mobileOpen={mobileMenuOpen} 
+        onClose={closeMobileMenu}
+      />
+      
       <div className="layout-main">
-        <Header />
+        <Header onMenuClick={toggleMobileMenu} />
         <main className="layout-content">
           <Outlet />
         </main>

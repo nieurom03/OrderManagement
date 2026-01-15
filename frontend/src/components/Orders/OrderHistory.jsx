@@ -1,7 +1,8 @@
-import React, { useEffect, useState } from 'react';
+import React, { useEffect, useState, useMemo } from 'react';
 import { useSelector } from 'react-redux';
 import { useTranslation } from 'react-i18next';
 import { selectOrders } from '../../redux/selectors/orderSelectors';
+import Pagination from '../common/Pagination';
 import './OrderHistory.css';
 
 const OrderHistory = ({ limit }) => {
@@ -9,27 +10,43 @@ const OrderHistory = ({ limit }) => {
   const allOrders = useSelector(selectOrders);
   const [currentPage, setCurrentPage] = useState(1);
   const [filter, setFilter] = useState('all');
-  const itemsPerPage = limit || 10;
+  const [itemsPerPage, setItemsPerPage] = useState(limit || 10);
 
   // Filter orders
-  const filteredOrders = filter === 'all'
-    ? allOrders
-    : allOrders.filter(o => o.status === filter);
+  const filteredOrders = useMemo(() => {
+    return filter === 'all'
+      ? allOrders
+      : allOrders.filter(o => o.status === filter);
+  }, [allOrders, filter]);
 
   // Sort by date (newest first)
-  const sortedOrders = [...filteredOrders].sort((a, b) => 
-    new Date(b.createdAt) - new Date(a.createdAt)
-  );
+  const sortedOrders = useMemo(() => {
+    return [...filteredOrders].sort((a, b) => 
+      new Date(b.createdAt) - new Date(a.createdAt)
+    );
+  }, [filteredOrders]);
 
   // Pagination
   const totalPages = Math.ceil(sortedOrders.length / itemsPerPage);
-  const startIndex = (currentPage - 1) * itemsPerPage;
-  const endIndex = startIndex + itemsPerPage;
-  const currentOrders = sortedOrders.slice(startIndex, endIndex);
+  const currentOrders = useMemo(() => {
+    const startIndex = (currentPage - 1) * itemsPerPage;
+    const endIndex = startIndex + itemsPerPage;
+    return sortedOrders.slice(startIndex, endIndex);
+  }, [sortedOrders, currentPage, itemsPerPage]);
+
+  // Reset to page 1 when filter changes
+  useEffect(() => {
+    setCurrentPage(1);
+  }, [filter]);
 
   const handlePageChange = (page) => {
     setCurrentPage(page);
     window.scrollTo({ top: 0, behavior: 'smooth' });
+  };
+
+  const handleItemsPerPageChange = (newItemsPerPage) => {
+    setItemsPerPage(newItemsPerPage);
+    setCurrentPage(1);
   };
 
   const formatDate = (dateString) => {
@@ -52,27 +69,6 @@ const OrderHistory = ({ limit }) => {
   return (
     <div className="order-history">
       <div className="history-header">
-        <div className="history-stats">
-          <div className="stat-item">
-            <span className="stat-number">{allOrders.length}</span>
-            <span className="stat-text">Tổng đơn</span>
-          </div>
-          <div className="stat-item">
-            <span className="stat-number">{allOrders.filter(o => o.status === 'completed').length}</span>
-            <span className="stat-text">Hoàn thành</span>
-          </div>
-          <div className="stat-item">
-            <span className="stat-number">{allOrders.filter(o => o.status === 'in_progress').length}</span>
-            <span className="stat-text">Đang giao</span>
-          </div>
-          <div className="stat-item">
-            <span className="stat-number">
-              {formatCurrency(allOrders.filter(o => o.status === 'completed').reduce((sum, o) => sum + o.totalAmount, 0))}
-            </span>
-            <span className="stat-text">Doanh thu</span>
-          </div>
-        </div>
-
         <div className="filter-bar">
           <button
             className={`filter-btn ${filter === 'all' ? 'active' : ''}`}
@@ -148,51 +144,15 @@ const OrderHistory = ({ limit }) => {
         </table>
       </div>
 
-      {totalPages > 1 && (
-        <div className="pagination">
-          <button
-            className="pagination-btn"
-            onClick={() => handlePageChange(currentPage - 1)}
-            disabled={currentPage === 1}
-          >
-            <span className="material-icons">chevron_left</span>
-            Trước
-          </button>
-          
-          <div className="pagination-numbers">
-            {[...Array(totalPages)].map((_, index) => {
-              const page = index + 1;
-              // Show first, last, current, and adjacent pages
-              if (
-                page === 1 ||
-                page === totalPages ||
-                (page >= currentPage - 1 && page <= currentPage + 1)
-              ) {
-                return (
-                  <button
-                    key={page}
-                    className={`pagination-number ${page === currentPage ? 'active' : ''}`}
-                    onClick={() => handlePageChange(page)}
-                  >
-                    {page}
-                  </button>
-                );
-              } else if (page === currentPage - 2 || page === currentPage + 2) {
-                return <span key={page} className="pagination-dots">...</span>;
-              }
-              return null;
-            })}
-          </div>
-
-          <button
-            className="pagination-btn"
-            onClick={() => handlePageChange(currentPage + 1)}
-            disabled={currentPage === totalPages}
-          >
-            Sau
-            <span className="material-icons">chevron_right</span>
-          </button>
-        </div>
+      {sortedOrders.length > 0 && (
+        <Pagination
+          currentPage={currentPage}
+          totalPages={totalPages}
+          totalItems={sortedOrders.length}
+          itemsPerPage={itemsPerPage}
+          onPageChange={handlePageChange}
+          onItemsPerPageChange={handleItemsPerPageChange}
+        />
       )}
     </div>
   );

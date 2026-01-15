@@ -15,7 +15,7 @@ A comprehensive delivery management web application with features for managing o
 - ✅ **💬 Chat System**: Real-time messaging between team members with unread notifications
 - ✅ **Dark Mode**: MS Teams-inspired theme with dark/light mode toggle
 - ✅ **Multi-language**: Support for English and Vietnamese
-- ✅ **Responsive Design**: Works on desktop, tablet, and mobile devices
+- ✅ **📱 Fully Responsive**: Optimized for mobile, tablet, and desktop with touch-friendly UI
 
 ### Mobile Application (Shipper App)
 - ✅ **📱 React Native App**: Native mobile app for delivery drivers
@@ -468,6 +468,8 @@ This project is for educational purposes.
 - 💬 [Chat Feature Guide](CHAT_FEATURE.md) - Detailed chat functionality documentation
 - 📦 [Products Module](PRODUCTS_MODULE.md) - Product management documentation
 - 🎨 [MS Teams Style Guide](MS_TEAMS_STYLE.md) - UI/UX styling reference
+- 📱 [Responsive Design](RESPONSIVE_DESIGN.md) - Mobile, tablet, desktop optimization
+- 📊 [Pagination & Tables](PAGINATION.md) - Table pagination và horizontal scroll
 
 ### Mobile Application
 - 📱 [Mobile App Overview](MOBILE_APP.md) - Complete mobile implementation guide

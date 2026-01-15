@@ -10,7 +10,7 @@ import { selectTheme } from '../../redux/selectors/settingsSelectors';
 import { selectChatUnreadCount } from '../../redux/selectors/chatSelectors';
 import './Header.css';
 
-const Header = () => {
+const Header = ({ onMenuClick }) => {
   const { t } = useTranslation();
   const dispatch = useDispatch();
   const navigate = useNavigate();
@@ -34,7 +34,13 @@ const Header = () => {
   };
 
   const handleToggleSidebar = () => {
-    dispatch(toggleSidebarAction());
+    // On mobile, use mobile menu toggle
+    if (window.innerWidth <= 768 && onMenuClick) {
+      onMenuClick();
+    } else {
+      // On desktop, toggle sidebar collapse
+      dispatch(toggleSidebarAction());
+    }
   };
 
   const handleToggleTheme = () => {

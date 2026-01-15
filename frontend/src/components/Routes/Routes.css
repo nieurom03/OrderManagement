@@ -121,3 +121,131 @@
   background-image: url('https://unpkg.com/leaflet@1.9.4/dist/images/marker-icon.png');
 }
 
+/* Responsive Breakpoints */
+
+/* Tablet (768px - 1024px) */
+@media (max-width: 1024px) {
+  .routes-page {
+    max-width: 100%;
+    height: calc(100vh - 100px);
+  }
+
+  .routes-container {
+    grid-template-columns: 300px 1fr;
+    gap: 16px;
+  }
+
+  .route-item-header {
+    flex-wrap: wrap;
+  }
+
+  .route-shipper {
+    font-size: 13px;
+  }
+
+  .route-order {
+    font-size: 11px;
+  }
+}
+
+/* Mobile (< 768px) */
+@media (max-width: 768px) {
+  .routes-page {
+    height: auto;
+    min-height: calc(100vh - 100px);
+  }
+
+  .routes-container {
+    grid-template-columns: 1fr;
+    gap: 12px;
+    overflow: visible;
+  }
+
+  .routes-list {
+    overflow-y: visible;
+    max-height: 400px;
+    overflow-y: auto;
+  }
+
+  .routes-map {
+    min-height: 400px;
+    height: 400px;
+  }
+
+  .route-item {
+    padding: 12px;
+  }
+
+  .route-item-header {
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .route-item-details {
+    gap: 6px;
+  }
+
+  .route-detail {
+    padding: 6px;
+    font-size: 12px;
+  }
+
+  .route-stats {
+    flex-direction: column;
+    gap: 4px;
+  }
+
+  .map-placeholder .material-icons {
+    font-size: 48px;
+  }
+
+  .map-placeholder p {
+    font-size: 14px;
+  }
+}
+
+/* Small Mobile (< 480px) */
+@media (max-width: 480px) {
+  .routes-page {
+    padding: 0;
+  }
+
+  .routes-container {
+    gap: 8px;
+  }
+
+  .routes-list {
+    max-height: 300px;
+  }
+
+  .routes-map {
+    min-height: 300px;
+    height: 300px;
+  }
+
+  .route-item {
+    padding: 10px;
+  }
+
+  .route-item-header {
+    gap: 6px;
+  }
+
+  .route-shipper {
+    font-size: 12px;
+  }
+
+  .route-order {
+    font-size: 10px;
+  }
+
+  .route-detail {
+    padding: 4px;
+    font-size: 11px;
+  }
+
+  .route-stats {
+    font-size: 11px;
+  }
+}
